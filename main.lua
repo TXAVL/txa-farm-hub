@@ -91,11 +91,35 @@ new("UICorner", {}, frame)
 
 local titleBar = new("TextLabel", {
     Size = UDim2.new(1, 0, 0, 36), BackgroundColor3 = Color3.fromRGB(30, 30, 36),
-    BorderSizePixel = 0, Text = "  TXA Farm Hub — Checkpoint",
+    BorderSizePixel = 0, Text = "  TXA Farm Hub — Kích Hoạt",
     Font = Enum.Font.GothamBold, TextSize = 16, TextXAlignment = Enum.TextXAlignment.Left,
     TextColor3 = Color3.fromRGB(235, 235, 240), Active = true,
 }, frame)
 new("UICorner", {}, titleBar)
+
+-- Nút đóng (ẩn khung này) + nút nổi để mở lại
+local closeBtn = new("TextButton", {
+    Size = UDim2.fromOffset(28, 28), Position = UDim2.new(1, -32, 0, 4),
+    BackgroundColor3 = Color3.fromRGB(60, 45, 45), Text = "✕",
+    Font = Enum.Font.GothamBold, TextSize = 16, TextColor3 = Color3.fromRGB(235, 235, 240),
+}, titleBar)
+new("UICorner", { CornerRadius = UDim.new(0, 6) }, closeBtn)
+
+local reopenBtn = new("TextButton", {
+    Size = UDim2.fromOffset(48, 28), Position = UDim2.new(0, 10, 0.4, 0),
+    BackgroundColor3 = Color3.fromRGB(63, 110, 230), Text = "TXA",
+    Font = Enum.Font.GothamBold, TextSize = 13, TextColor3 = Color3.new(1, 1, 1), Visible = false,
+}, gui)
+new("UICorner", { CornerRadius = UDim.new(0, 6) }, reopenBtn)
+
+closeBtn.Activated:Connect(function()
+    frame.Visible = false
+    reopenBtn.Visible = true
+end)
+reopenBtn.Activated:Connect(function()
+    frame.Visible = true
+    reopenBtn.Visible = false
+end)
 
 -- Kéo khung bằng thanh tiêu đề (chuột và cảm ứng)
 do
@@ -186,7 +210,7 @@ confirmBtn.Activated:Connect(function()
         return
     end
     if not checkpointToken then
-        setStatus("Chưa có checkpoint. Bấm \"Lấy Key\" trước.", true)
+        setStatus("Chưa tạo yêu cầu kích hoạt. Bấm \"Lấy Key\" trước.", true)
         return
     end
     confirmBtn.Text = "Đang kiểm tra..."
