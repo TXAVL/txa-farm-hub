@@ -1,7 +1,7 @@
 {
-  "version": "3.2.1",
+  "version": "3.2.2",
   "changelog": [
-    "Chuyển Sea tự dừng farm, nếu đang dính Combat sẽ tự bay lên cao chờ hết Combat rồi tự động chuyển Sea",
-    "Thêm bảng thống kê Kết quả nhập Giftcode ngay trên giao diện và Logs: Tổng / Nhập được / Đã dùng / Thất bại"
+    "Nâng cấp Auto Quest: đọc chính xác nhiệm vụ đang nhận (hiện trực tiếp ở tab Thông Tin), tự đóng khung thoại NPC nếu bật nhầm và kiểm tra kết quả StartQuest thật",
+    "Chặn rõ ràng bằng Toast + Log tên nhiệm vụ đang làm dở nếu không khớp; thêm công tắc Tự hủy nhiệm vụ cũ nếu không khớp và nút Hủy nhiệm vụ đang làm dở trong tab Farm"
   ]
 }
