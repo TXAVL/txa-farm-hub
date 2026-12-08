@@ -4,3 +4,5 @@ payload.b64
 encrypt.py
 build/
 gate/
+main.src.lua
+minify.py
