@@ -18,8 +18,17 @@
 
 local GATE_URL = "https://txa-bf.vercel.app"
 
-local player = game:GetService("Players").LocalPlayer
+local Players = game:GetService("Players")
+local HttpService = game:GetService("HttpService")
+local UserInputService = game:GetService("UserInputService")
+local player = Players.LocalPlayer
 local uid = tostring(player.UserId)
+
+-- game:HttpGet là API cũ, bản Roblox/Studio mới đã bỏ hẳn. Dùng HttpService:GetAsync.
+-- (Studio: nhớ bật Game Settings > Security > Allow HTTP Requests)
+local function httpGet(url)
+    return HttpService:GetAsync(url)
+end
 
 ---------------------------------------------------------------- DEVICE ID
 -- Lưu một chuỗi ngẫu nhiên vào file cục bộ để "nhận lại máy" giữa các lần chạy.
@@ -75,11 +84,39 @@ local frame = new("Frame", {
     BackgroundColor3 = Color3.fromRGB(20, 20, 24), BorderSizePixel = 0,
 }, gui)
 new("UICorner", {}, frame)
-new("TextLabel", {
-    Size = UDim2.new(1, 0, 0, 36), BackgroundTransparency = 1,
-    Text = "TXA Farm Hub — Checkpoint", Font = Enum.Font.GothamBold, TextSize = 16,
-    TextColor3 = Color3.fromRGB(235, 235, 240),
+
+local titleBar = new("TextLabel", {
+    Size = UDim2.new(1, 0, 0, 36), BackgroundColor3 = Color3.fromRGB(30, 30, 36),
+    BorderSizePixel = 0, Text = "  TXA Farm Hub — Checkpoint",
+    Font = Enum.Font.GothamBold, TextSize = 16, TextXAlignment = Enum.TextXAlignment.Left,
+    TextColor3 = Color3.fromRGB(235, 235, 240), Active = true,
 }, frame)
+new("UICorner", {}, titleBar)
+
+-- Kéo khung bằng thanh tiêu đề (chuột và cảm ứng)
+do
+    local dragStart, startPos
+    titleBar.InputBegan:Connect(function(input)
+        if input.UserInputType == Enum.UserInputType.MouseButton1
+            or input.UserInputType == Enum.UserInputType.Touch then
+            dragStart, startPos = input.Position, frame.Position
+        end
+    end)
+    UserInputService.InputChanged:Connect(function(input)
+        if dragStart and (input.UserInputType == Enum.UserInputType.MouseMovement
+            or input.UserInputType == Enum.UserInputType.Touch) then
+            local d = input.Position - dragStart
+            frame.Position = UDim2.new(startPos.X.Scale, startPos.X.Offset + d.X,
+                                       startPos.Y.Scale, startPos.Y.Offset + d.Y)
+        end
+    end)
+    UserInputService.InputEnded:Connect(function(input)
+        if input.UserInputType == Enum.UserInputType.MouseButton1
+            or input.UserInputType == Enum.UserInputType.Touch then
+            dragStart = nil
+        end
+    end)
+end
 
 local statusLabel = new("TextLabel", {
     Size = UDim2.new(1, -24, 0, 60), Position = UDim2.fromOffset(12, 40),
@@ -120,7 +157,7 @@ end
 getKeyBtn.Activated:Connect(function()
     getKeyBtn.Text = "Đang tạo..."
     local ok, body = pcall(function()
-        return game:HttpGet(GATE_URL .. "/api/session/start?uid=" .. uid .. "&device=" .. deviceId)
+        return httpGet(GATE_URL .. "/api/session/start?uid=" .. uid .. "&device=" .. deviceId)
     end)
     getKeyBtn.Text = "Lấy Key"
     if not ok then
@@ -150,7 +187,7 @@ confirmBtn.Activated:Connect(function()
     end
     confirmBtn.Text = "Đang kiểm tra..."
     local ok, body = pcall(function()
-        return game:HttpGet(GATE_URL .. "/api/validate?uid=" .. uid
+        return httpGet(GATE_URL .. "/api/validate?uid=" .. uid
             .. "&key=" .. key .. "&device=" .. deviceId .. "&token=" .. checkpointToken)
     end)
     confirmBtn.Text = "Xác nhận"
