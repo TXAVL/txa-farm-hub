@@ -104,8 +104,9 @@ local blocker = new("Frame", {
     BackgroundTransparency = 0.45, BorderSizePixel = 0, Active = true,
 }, gui)
 
+-- Form đặt gần đỉnh màn hình; toast thông báo nằm riêng ở đáy màn hình (bên dưới).
 local frame = new("Frame", {
-    Size = UDim2.fromOffset(420, 260), Position = UDim2.new(0.5, -210, 0.5, -130),
+    Size = UDim2.fromOffset(420, 240), Position = UDim2.new(0.5, -210, 0, 30),
     BackgroundColor3 = Color3.fromRGB(20, 20, 24), BorderSizePixel = 0,
 }, gui)
 new("UICorner", {}, frame)
@@ -196,22 +197,26 @@ do
     end)
 end
 
-local statusLabel = new("TextLabel", {
-    Size = UDim2.new(1, -24, 0, 60), Position = UDim2.fromOffset(12, 40),
-    BackgroundTransparency = 1, Text = "Bấm \"Lấy Key\" để nhận link. Mở link đó trong trình duyệt.",
-    Font = Enum.Font.Gotham, TextSize = 13, TextWrapped = true,
-    TextColor3 = Color3.fromRGB(170, 170, 180), TextYAlignment = Enum.TextYAlignment.Top,
+-- Ô hiển thị link vừa tạo: TextBox để bấm giữ/chọn copy tay nếu setclipboard
+-- không có trên executor. Không ghi hướng dẫn dài dòng ở đây nữa.
+local linkBox = new("TextBox", {
+    Size = UDim2.new(1, -24, 0, 32), Position = UDim2.fromOffset(12, 40),
+    BackgroundColor3 = Color3.fromRGB(14, 14, 17), BorderSizePixel = 0,
+    PlaceholderText = "Bấm \"Lấy Key\" để tạo link", Text = "", TextEditable = false,
+    ClearTextOnFocus = false, Font = Enum.Font.Code, TextSize = 12,
+    TextColor3 = Color3.fromRGB(150, 190, 255), TextTruncate = Enum.TextTruncate.AtEnd,
 }, frame)
+new("UICorner", { CornerRadius = UDim.new(0, 8) }, linkBox)
 
 local getKeyBtn = new("TextButton", {
-    Size = UDim2.new(1, -24, 0, 36), Position = UDim2.fromOffset(12, 108),
+    Size = UDim2.new(1, -24, 0, 36), Position = UDim2.fromOffset(12, 80),
     BackgroundColor3 = Color3.fromRGB(63, 110, 230), Text = "Lấy Key",
     Font = Enum.Font.GothamBold, TextSize = 14, TextColor3 = Color3.new(1, 1, 1),
 }, frame)
 new("UICorner", { CornerRadius = UDim.new(0, 8) }, getKeyBtn)
 
 local keyBox = new("TextBox", {
-    Size = UDim2.new(1, -24, 0, 36), Position = UDim2.fromOffset(12, 154),
+    Size = UDim2.new(1, -24, 0, 36), Position = UDim2.fromOffset(12, 126),
     BackgroundColor3 = Color3.fromRGB(32, 32, 38), BorderSizePixel = 0,
     PlaceholderText = "Dán key vào đây", Text = "", ClearTextOnFocus = false,
     Font = Enum.Font.Code, TextSize = 14, TextColor3 = Color3.new(1, 1, 1),
@@ -219,7 +224,7 @@ local keyBox = new("TextBox", {
 new("UICorner", { CornerRadius = UDim.new(0, 8) }, keyBox)
 
 local confirmBtn = new("TextButton", {
-    Size = UDim2.new(1, -24, 0, 36), Position = UDim2.fromOffset(12, 200),
+    Size = UDim2.new(1, -24, 0, 36), Position = UDim2.fromOffset(12, 172),
     BackgroundColor3 = Color3.fromRGB(46, 160, 90), Text = "Xác nhận",
     Font = Enum.Font.GothamBold, TextSize = 14, TextColor3 = Color3.new(1, 1, 1),
 }, frame)
@@ -227,9 +232,31 @@ new("UICorner", { CornerRadius = UDim.new(0, 8) }, confirmBtn)
 
 local checkpointToken = nil
 
-local function setStatus(text, isError)
-    statusLabel.Text = text
-    statusLabel.TextColor3 = isError and Color3.fromRGB(230, 100, 100) or Color3.fromRGB(170, 170, 180)
+---------------------------------------------------------------- TOAST (ĐÁY MÀN HÌNH)
+-- Thông báo ngắn, tự ẩn sau vài giây, nằm riêng ở đáy màn hình, không lẫn vào form.
+local toast = new("TextLabel", {
+    Size = UDim2.new(0, 360, 0, 44), Position = UDim2.new(0.5, -180, 1, -70),
+    BackgroundColor3 = Color3.fromRGB(20, 20, 24), BackgroundTransparency = 1,
+    TextTransparency = 1, Text = "", Font = Enum.Font.GothamBold, TextSize = 13,
+    TextWrapped = true, TextColor3 = Color3.new(1, 1, 1),
+}, gui)
+new("UICorner", { CornerRadius = UDim.new(0, 10) }, toast)
+
+local toastSeq = 0
+local function showToast(text, kind) -- kind: "ok" | "error"
+    toastSeq += 1
+    local mySeq = toastSeq
+    toast.Text = text
+    toast.BackgroundColor3 = kind == "error"
+        and Color3.fromRGB(120, 40, 40) or Color3.fromRGB(35, 110, 65)
+    toast.BackgroundTransparency = 0.05
+    toast.TextTransparency = 0
+    task.delay(3, function()
+        if mySeq ~= toastSeq then return end -- có toast mới hơn đè lên, bỏ qua
+        local tween = game:GetService("TweenService"):Create(
+            toast, TweenInfo.new(0.4), { BackgroundTransparency = 1, TextTransparency = 1 })
+        tween:Play()
+    end)
 end
 
 connect(getKeyBtn.Activated, function()
@@ -239,28 +266,32 @@ connect(getKeyBtn.Activated, function()
     end)
     getKeyBtn.Text = "Lấy Key"
     if not ok then
-        setStatus("Không gọi được server: " .. tostring(body), true)
+        showToast("Không gọi được server", "error")
         return
     end
-    local decoded = game:GetService("HttpService"):JSONDecode(body)
-    if not decoded.ok then
-        setStatus("Lỗi: " .. tostring(decoded.error), true)
+    local decodeOk, decoded = pcall(function()
+        return HttpService:JSONDecode(body)
+    end)
+    if not decodeOk or not decoded.ok then
+        showToast("Tạo link thất bại", "error")
         return
     end
     checkpointToken = decoded.token
-    if setclipboard then pcall(setclipboard, decoded.url) end
-    setStatus("Đã copy link vào clipboard:\n" .. decoded.url .. "\nMở link đó, đợi 15s, bấm Lấy Key, rồi dán key vào ô bên dưới.")
-    print("[TXA] Link lấy key: " .. decoded.url)
+    linkBox.Text = decoded.url
+    print("[TXA] Link lấy key: " .. decoded.url) -- phòng khi executor không có setclipboard
+
+    local copied = setclipboard ~= nil and pcall(setclipboard, decoded.url)
+    showToast(copied and "Đã tạo link, đã copy vào clipboard" or "Đã tạo link (copy thủ công ở ô trên)", "ok")
 end)
 
 connect(confirmBtn.Activated, function()
     local key = keyBox.Text:gsub("%s+", "")
     if key == "" then
-        setStatus("Chưa nhập key", true)
+        showToast("Chưa nhập key", "error")
         return
     end
     if not checkpointToken then
-        setStatus("Chưa tạo yêu cầu kích hoạt. Bấm \"Lấy Key\" trước.", true)
+        showToast("Chưa tạo link. Bấm \"Lấy Key\" trước.", "error")
         return
     end
     confirmBtn.Text = "Đang kiểm tra..."
@@ -270,13 +301,14 @@ connect(confirmBtn.Activated, function()
     end)
     confirmBtn.Text = "Xác nhận"
     if not ok then
-        setStatus("Không gọi được server: " .. tostring(body), true)
+        showToast("Không gọi được server", "error")
         return
     end
 
     local chunk, compileErr = loadstring(body)
     if not chunk then
-        setStatus("Server trả dữ liệu không hợp lệ: " .. tostring(compileErr), true)
+        showToast("Server trả dữ liệu không hợp lệ", "error")
+        print("[TXA] Lỗi biên dịch: " .. tostring(compileErr))
         return
     end
 
@@ -284,11 +316,12 @@ connect(confirmBtn.Activated, function()
     -- server trả cả script thật nên chunk() sẽ không throw.
     local runOk, runErr = pcall(chunk)
     if not runOk then
-        setStatus(tostring(runErr), true)
+        showToast(tostring(runErr), "error")
         return
     end
 
-    unloadCheckpoint()
+    showToast("Xác nhận thành công, đang mở Farm Hub", "ok")
+    task.delay(0.8, unloadCheckpoint) -- để toast kịp hiện trước khi gui bị huỷ
 end)
 
 function unloadCheckpoint()
