@@ -1,6 +1,6 @@
 {
-  "version": "3.3.2",
+  "version": "3.3.3",
   "changelog": [
-    "Tối ưu tiết kiệm Fast Origin Transfer (FOT) & Blob trên Vercel: bỏ tham số phá cache ở /api/codes và /api/servers để dùng Vercel Edge CDN, tự động xóa báo cáo telemetry cũ quá 25 bản"
+    "Sửa lỗi chỉ đánh 1 con quái rồi đứng chờ 1 chỗ: tự mở rộng tìm quái nhiệm vụ khắp đảo (1500 stud) và tự bay tuần tra qua toàn bộ các bãi spawn thật trong _WorldOrigin.EnemySpawns"
   ]
 }
