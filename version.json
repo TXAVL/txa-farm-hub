@@ -1,7 +1,6 @@
 {
-  "version": "3.3.1",
+  "version": "3.3.2",
   "changelog": [
-    "Giảm cache /api/servers xuống 5 giây và thêm excludeFullGames=true để số người sát thực tế hơn",
-    "Tự dừng toàn bộ Farm/Bay/ESP và lưu logs trước khi chuyển server để hết khựng/lag sau khi bấm Xác nhận, kèm bắt lỗi TeleportInitFailed nếu server vừa đầy"
+    "Tối ưu tiết kiệm Fast Origin Transfer (FOT) & Blob trên Vercel: bỏ tham số phá cache ở /api/codes và /api/servers để dùng Vercel Edge CDN, tự động xóa báo cáo telemetry cũ quá 25 bản"
   ]
 }
