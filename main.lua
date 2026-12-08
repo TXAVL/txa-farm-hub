@@ -24,9 +24,13 @@ local UserInputService = game:GetService("UserInputService")
 local player = Players.LocalPlayer
 local uid = tostring(player.UserId)
 
--- game:HttpGet là API cũ, bản Roblox/Studio mới đã bỏ hẳn. Dùng HttpService:GetAsync.
--- (Studio: nhớ bật Game Settings > Security > Allow HTTP Requests)
+-- Mỗi executor hỗ trợ khác nhau: cái thì chỉ cho game:HttpGet (API cũ),
+-- cái thì chặn nó và chỉ cho HttpService:GetAsync. Thử lần lượt cho chắc.
 local function httpGet(url)
+    if typeof(game.HttpGet) == "function" then
+        local ok, result = pcall(game.HttpGet, game, url)
+        if ok then return result end
+    end
     return HttpService:GetAsync(url)
 end
 
