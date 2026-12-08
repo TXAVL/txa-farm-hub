@@ -1,9 +1,8 @@
 {
-  "version": "3.0.0",
+  "version": "3.1.0",
   "changelog": [
-    "Bản nâng cấp VIP Pro v3.0.0: đồng bộ toàn bộ Quest Sea 1/2/3 (gồm Hydra DragonCrew/VenomCrew & TikiQuest3 Lv 2550-2575), 6 PlaceId Sea và LEVEL_CAP động",
-    "Thêm 24 Boss có tọa độ spawn & Tự nhận Quest Boss, Farm Đặc Biệt (Bones, Cake Prince, Ectoplasm, Elite Hunter, Tyrant of the Skies, Pirate Raid) và Auto Đánh Đảo Raid",
-    "Thêm Auto Hái Berry & ESP Berry (CollectionService BerryBush), Chest _ChestTagged, nhận diện tên thật 39 Trái Ác Quỷ theo MeshId, Auto Skill Z/X/C/V/F và M1 Trái (LeftClickRemote)",
-    "Thêm tab Cửa Hàng (Shop 1-Click: 11 Võ, 4 Haki, 9 Kiếm, 7 Súng, Phụ kiện, Đổi Tộc, Reset Stat), __ServerBrowser nội bộ chống 429 và 53 Giftcode"
+    "Sửa lọc kết quả Giftcode (không còn báo nhầm 'Code must be exactly 12 characters' là thành công, thống kê rõ Mới / Đã dùng / Hết hạn)",
+    "Tự động tải danh sách Giftcode mới nhất từ server (/api/codes) mỗi khi bấm nhập code, không cần chờ cập nhật script",
+    "Thêm nút Gửi Logs & Thông tin nhân vật về Server (ngay trên khung Logs và trong tab Hệ Thống), phân tách rõ 4 phần: Nhân vật, Cấu hình Hub, Trạng thái đang bật và Khung Logs"
   ]
 }
