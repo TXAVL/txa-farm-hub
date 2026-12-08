@@ -1,9 +1,9 @@
 {
-  "version": "2.1.0",
+  "version": "3.0.0",
   "changelog": [
-    "Bay chống rơi nước mượt hơn (khóa vận tốc 0 bằng BodyVelocity + giữ độ cao an toàn qua biển)",
-    "Tự khớp vị trí NPC nhận nhiệm vụ trực tiếp từ workspace.NPCs theo tên thật (GuideModule)",
-    "Thêm Chọn Server (Dropdown hiển thị người/ping/mã), Rejoin Server và Nhập toàn bộ 34 Giftcode",
-    "Thêm Auto Ken (Haki Quan Sát), Cất toàn bộ Trái trong Backpack vào kho, Gom Quái SimulationRadius và Full Dump chống treo"
+    "Bản nâng cấp VIP Pro v3.0.0: đồng bộ toàn bộ Quest Sea 1/2/3 (gồm Hydra DragonCrew/VenomCrew & TikiQuest3 Lv 2550-2575), 6 PlaceId Sea và LEVEL_CAP động",
+    "Thêm 24 Boss có tọa độ spawn & Tự nhận Quest Boss, Farm Đặc Biệt (Bones, Cake Prince, Ectoplasm, Elite Hunter, Tyrant of the Skies, Pirate Raid) và Auto Đánh Đảo Raid",
+    "Thêm Auto Hái Berry & ESP Berry (CollectionService BerryBush), Chest _ChestTagged, nhận diện tên thật 39 Trái Ác Quỷ theo MeshId, Auto Skill Z/X/C/V/F và M1 Trái (LeftClickRemote)",
+    "Thêm tab Cửa Hàng (Shop 1-Click: 11 Võ, 4 Haki, 9 Kiếm, 7 Súng, Phụ kiện, Đổi Tộc, Reset Stat), __ServerBrowser nội bộ chống 429 và 53 Giftcode"
   ]
 }
