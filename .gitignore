@@ -1,0 +1,6 @@
+# Nguồn thật, công cụ mã hoá cũ, build cục bộ — KHÔNG public nữa
+txa_farm_hub.luau
+payload.b64
+encrypt.py
+build/
+gate/

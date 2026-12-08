@@ -1,0 +1,8 @@
+{
+  "version": "1.2.0",
+  "changelog": [
+    "Chuyển sang server gác cổng theo UserId",
+    "Script thật không còn public trên GitHub",
+    "Sửa lỗi hiện UserId trong thông báo từ chối"
+  ]
+}
