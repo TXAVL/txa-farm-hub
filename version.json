@@ -1,9 +1,9 @@
 {
-  "version": "1.4.0",
+  "version": "1.5.0",
   "changelog": [
-    "Tự nhớ key 24 giờ (auto-login) khi mở lại game trên cùng thiết bị",
-    "Chống spam checkpoint và khóa lấy key theo UserId + thiết bị + mạng",
-    "Ẩn mã nguồn loader qua /api/loader và làm mới giao diện trang lấy key",
-    "Thêm nút Cập nhật ngay trong tab Cài đặt để nạp bản mới trực tiếp"
+    "Bật Auto Farm theo nhiệm vụ (Sea 1 / Sea 2 / Sea 3, mặc định Sea 2)",
+    "Cho chọn đảo farm tùy theo các đảo đã mở khóa theo Level + nút Bay tới đảo",
+    "Đánh M1 chuẩn Blox Fruits qua RE/RegisterAttack + RE/RegisterHit, tự chọn vũ khí theo ToolTip",
+    "Thêm Toast thông báo đáy màn hình cho toàn bộ nút bấm trong Hub"
   ]
 }
