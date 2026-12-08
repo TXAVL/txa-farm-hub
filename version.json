@@ -1,7 +1,7 @@
 {
-  "version": "3.2.4",
+  "version": "3.2.5",
   "changelog": [
-    "Thêm proxy /api/servers trên máy chủ TXA (tránh chặn trên điện thoại & 429), kèm in rõ chi tiết lỗi từng nguồn vào Logs nếu thất bại",
-    "Sửa lỗi bay qua đảo bị đứng lơ lửng giữa biển: giới hạn bước nhảy dt chống rubberband khi load map, gắn tag Teleporting, nâng trần bay 160 stud và tự hạ cánh tắt bay khi tới đảo/NPC"
+    "Hạ cánh an toàn bằng Raycast: khi bay tới đảo/NPC hoặc bấm Dừng bay ngay, tự quét tìm mặt đất cứng (bỏ qua mặt nước) để đáp xuống đất",
+    "Nếu đang ở giữa biển chưa có đất liền, tự tạo bệ đỡ TXA_SafePad ngay dưới chân để không rơi xuống nước mất máu"
   ]
 }
