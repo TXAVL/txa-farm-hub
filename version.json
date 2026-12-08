@@ -1,7 +1,7 @@
 {
-  "version": "3.2.2",
+  "version": "3.2.3",
   "changelog": [
-    "Nâng cấp Auto Quest: đọc chính xác nhiệm vụ đang nhận (hiện trực tiếp ở tab Thông Tin), tự đóng khung thoại NPC nếu bật nhầm và kiểm tra kết quả StartQuest thật",
-    "Chặn rõ ràng bằng Toast + Log tên nhiệm vụ đang làm dở nếu không khớp; thêm công tắc Tự hủy nhiệm vụ cũ nếu không khớp và nút Hủy nhiệm vụ đang làm dở trong tab Farm"
+    "Cập nhật tọa độ chuẩn từ dump thật PlaceVersion 4633 cho Fountain City (Freezeburg Quest Giver Y=74.9, Galley Pirate/Captain, Cyborg)",
+    "Bổ sung tên Boss mới ở Sea 1 (Magma General, Sky Warlord) cùng tọa độ spawn thật"
   ]
 }
