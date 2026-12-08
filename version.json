@@ -1,8 +1,7 @@
 {
-  "version": "3.2.0",
+  "version": "3.2.1",
   "changelog": [
-    "Gộp quản lý Server về 1 chỗ duy nhất (tải danh sách chạy nền không đơ game, tự có timeout chống treo)",
-    "Thêm hộp thoại xác nhận [Hủy / Xác nhận] trước khi chuyển server hoặc Rejoin — không còn tự nhảy server ngoài ý muốn",
-    "Dịch rõ kết quả mua ở tab Cửa Hàng (Thành công / Đã sở hữu / Thiếu Beli-Frag / Sai Sea hoặc chưa mở khóa)"
+    "Chuyển Sea tự dừng farm, nếu đang dính Combat sẽ tự bay lên cao chờ hết Combat rồi tự động chuyển Sea",
+    "Thêm bảng thống kê Kết quả nhập Giftcode ngay trên giao diện và Logs: Tổng / Nhập được / Đã dùng / Thất bại"
   ]
 }
