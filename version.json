@@ -1,7 +1,7 @@
 {
-  "version": "3.2.5",
+  "version": "3.2.6",
   "changelog": [
-    "Hạ cánh an toàn bằng Raycast: khi bay tới đảo/NPC hoặc bấm Dừng bay ngay, tự quét tìm mặt đất cứng (bỏ qua mặt nước) để đáp xuống đất",
-    "Nếu đang ở giữa biển chưa có đất liền, tự tạo bệ đỡ TXA_SafePad ngay dưới chân để không rơi xuống nước mất máu"
+    "Sửa lỗi kẹt không di chuyển được sau khi bay tới NPC: dọn sạch toàn bộ TXA_FlyLock, mở khóa Anchored/PlatformStand/Sit/WalkSpeed và dò sàn ngay dưới chân NPC (không bắn trúng mái nhà)",
+    "Thêm nút Gỡ kẹt nhân vật (Unstuck) trong tab Dịch Chuyển"
   ]
 }
