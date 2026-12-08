@@ -1,8 +1,8 @@
 {
-  "version": "3.1.0",
+  "version": "3.2.0",
   "changelog": [
-    "Sửa lọc kết quả Giftcode (không còn báo nhầm 'Code must be exactly 12 characters' là thành công, thống kê rõ Mới / Đã dùng / Hết hạn)",
-    "Tự động tải danh sách Giftcode mới nhất từ server (/api/codes) mỗi khi bấm nhập code, không cần chờ cập nhật script",
-    "Thêm nút Gửi Logs & Thông tin nhân vật về Server (ngay trên khung Logs và trong tab Hệ Thống), phân tách rõ 4 phần: Nhân vật, Cấu hình Hub, Trạng thái đang bật và Khung Logs"
+    "Gộp quản lý Server về 1 chỗ duy nhất (tải danh sách chạy nền không đơ game, tự có timeout chống treo)",
+    "Thêm hộp thoại xác nhận [Hủy / Xác nhận] trước khi chuyển server hoặc Rejoin — không còn tự nhảy server ngoài ý muốn",
+    "Dịch rõ kết quả mua ở tab Cửa Hàng (Thành công / Đã sở hữu / Thiếu Beli-Frag / Sai Sea hoặc chưa mở khóa)"
   ]
 }
