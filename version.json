@@ -1,7 +1,7 @@
 {
-  "version": "3.2.6",
+  "version": "3.3.0",
   "changelog": [
-    "Sửa lỗi kẹt không di chuyển được sau khi bay tới NPC: dọn sạch toàn bộ TXA_FlyLock, mở khóa Anchored/PlatformStand/Sit/WalkSpeed và dò sàn ngay dưới chân NPC (không bắn trúng mái nhà)",
-    "Thêm nút Gỡ kẹt nhân vật (Unstuck) trong tab Dịch Chuyển"
+    "Sửa triệt để lỗi Auto Quest đứng im trên đầu NPC: nhận diện đúng mã trả về StartQuest (0 = đã nhận, 3 = đã có NV trên server), tự bay thẳng ra bãi quái đánh và tự nhận tiếp NV mới",
+    "Tự động lưu toàn bộ logs hoạt động vào file riêng TXAHub/logs/txa_log_*.txt và TXAHub/logs/latest.txt; khi bấm Gửi SV sẽ gửi trọn bộ lịch sử logs (tối đa 250 dòng) lên server"
   ]
 }
