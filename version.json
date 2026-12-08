@@ -1,8 +1,9 @@
 {
-  "version": "1.3.0",
+  "version": "1.4.0",
   "changelog": [
-    "Chuyển sang hệ thống checkpoint + key (lấy key qua trang web, nhập lại trong game)",
-    "Key gắn với UserId và thiết bị (file cục bộ), hạn 24 giờ",
-    "UserId thử nghiệm được cấp key vĩnh viễn"
+    "Tự nhớ key 24 giờ (auto-login) khi mở lại game trên cùng thiết bị",
+    "Chống spam checkpoint và khóa lấy key theo UserId + thiết bị + mạng",
+    "Ẩn mã nguồn loader qua /api/loader và làm mới giao diện trang lấy key",
+    "Thêm nút Cập nhật ngay trong tab Cài đặt để nạp bản mới trực tiếp"
   ]
 }
