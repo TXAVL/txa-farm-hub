@@ -6,3 +6,8 @@ build/
 gate/
 main.src.lua
 minify.py
+build.py
+PRODUCT.md
+.impeccable/
+.taste-skill/
+__pycache__/
