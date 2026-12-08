@@ -1,7 +1,7 @@
 {
-  "version": "3.2.3",
+  "version": "3.2.4",
   "changelog": [
-    "Cập nhật tọa độ chuẩn từ dump thật PlaceVersion 4633 cho Fountain City (Freezeburg Quest Giver Y=74.9, Galley Pirate/Captain, Cyborg)",
-    "Bổ sung tên Boss mới ở Sea 1 (Magma General, Sky Warlord) cùng tọa độ spawn thật"
+    "Thêm proxy /api/servers trên máy chủ TXA (tránh chặn trên điện thoại & 429), kèm in rõ chi tiết lỗi từng nguồn vào Logs nếu thất bại",
+    "Sửa lỗi bay qua đảo bị đứng lơ lửng giữa biển: giới hạn bước nhảy dt chống rubberband khi load map, gắn tag Teleporting, nâng trần bay 160 stud và tự hạ cánh tắt bay khi tới đảo/NPC"
   ]
 }
