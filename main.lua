@@ -83,11 +83,42 @@ local guiOk = not game:GetService("RunService"):IsStudio() and pcall(function()
 end)
 if not guiOk then gui.Parent = player:WaitForChild("PlayerGui") end
 
+-- Lớp phủ toàn màn hình: chặn click/chạm xuyên qua khung xuống game bên dưới
+local blocker = new("Frame", {
+    Size = UDim2.fromScale(1, 1), BackgroundColor3 = Color3.new(0, 0, 0),
+    BackgroundTransparency = 0.45, BorderSizePixel = 0, Active = true,
+}, gui)
+
 local frame = new("Frame", {
     Size = UDim2.fromOffset(420, 260), Position = UDim2.new(0.5, -210, 0.5, -130),
     BackgroundColor3 = Color3.fromRGB(20, 20, 24), BorderSizePixel = 0,
 }, gui)
 new("UICorner", {}, frame)
+
+-- Khoá di chuyển nhân vật trong lúc khung đang mở (bàn phím/joystick không bị
+-- lớp phủ GUI chặn, nên phải tắt riêng ở Humanoid)
+local lockedSpeed, lockedJump = nil, nil
+local function setMovementLocked(locked)
+    local char = player.Character
+    local hum = char and char:FindFirstChildOfClass("Humanoid")
+    if not hum then return end
+    if locked then
+        if lockedSpeed == nil then
+            lockedSpeed, lockedJump = hum.WalkSpeed, hum.JumpPower
+        end
+        hum.WalkSpeed, hum.JumpPower = 0, 0
+    elseif lockedSpeed ~= nil then
+        hum.WalkSpeed, hum.JumpPower = lockedSpeed, lockedJump
+        lockedSpeed, lockedJump = nil, nil
+    end
+end
+setMovementLocked(true)
+player.CharacterAdded:Connect(function()
+    if blocker.Visible then
+        lockedSpeed, lockedJump = nil, nil -- nhân vật mới, lấy lại tốc độ mặc định
+        setMovementLocked(true)
+    end
+end)
 
 local titleBar = new("TextLabel", {
     Size = UDim2.new(1, 0, 0, 36), BackgroundColor3 = Color3.fromRGB(30, 30, 36),
@@ -114,11 +145,15 @@ new("UICorner", { CornerRadius = UDim.new(0, 6) }, reopenBtn)
 
 closeBtn.Activated:Connect(function()
     frame.Visible = false
+    blocker.Visible = false
     reopenBtn.Visible = true
+    setMovementLocked(false)
 end)
 reopenBtn.Activated:Connect(function()
     frame.Visible = true
+    blocker.Visible = true
     reopenBtn.Visible = false
+    setMovementLocked(true)
 end)
 
 -- Kéo khung bằng thanh tiêu đề (chuột và cảm ứng)
@@ -238,5 +273,6 @@ confirmBtn.Activated:Connect(function()
         return
     end
 
+    setMovementLocked(false)
     gui:Destroy()
 end)
