@@ -1,6 +1,6 @@
 {
-  "version": "3.3.3",
+  "version": "3.3.4",
   "changelog": [
-    "Sửa lỗi chỉ đánh 1 con quái rồi đứng chờ 1 chỗ: tự mở rộng tìm quái nhiệm vụ khắp đảo (1500 stud) và tự bay tuần tra qua toàn bộ các bãi spawn thật trong _WorldOrigin.EnemySpawns"
+    "Rút chu kỳ tự kiểm tra bản cập nhật xuống 3 phút / lần (UPDATE_INTERVAL = 180) và đổi nút nổi TXA thành TXA* màu xanh khi phát hiện bản mới"
   ]
 }
