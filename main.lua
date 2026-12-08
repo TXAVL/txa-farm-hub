@@ -69,6 +69,21 @@ end
 
 local deviceId = getDeviceId()
 
+---------------------------------------------------------------- CHỐNG CHẠY TRÙNG
+-- Bấm Run/loadstring nhiều lần liên tục trước đây sẽ chồng thêm khung GUI và
+-- kết nối InputChanged mỗi lần. Gỡ sạch bản trước đó trước khi dựng bản mới.
+local env = (getgenv and getgenv()) or _G
+if env.TXA_Checkpoint_Unload then pcall(env.TXA_Checkpoint_Unload) end
+
+local connections = {}
+local function connect(signal, fn)
+    local c = signal:Connect(fn)
+    table.insert(connections, c)
+    return c
+end
+
+local unloadCheckpoint -- gán giá trị thật ở cuối file, sau khi gui/frame đã tồn tại
+
 ---------------------------------------------------------------- GUI CHECKPOINT
 local function new(class, props, parent)
     local obj = Instance.new(class)
@@ -113,7 +128,7 @@ local function setMovementLocked(locked)
     end
 end
 setMovementLocked(true)
-player.CharacterAdded:Connect(function()
+connect(player.CharacterAdded, function()
     if blocker.Visible then
         lockedSpeed, lockedJump = nil, nil -- nhân vật mới, lấy lại tốc độ mặc định
         setMovementLocked(true)
@@ -143,13 +158,13 @@ local reopenBtn = new("TextButton", {
 }, gui)
 new("UICorner", { CornerRadius = UDim.new(0, 6) }, reopenBtn)
 
-closeBtn.Activated:Connect(function()
+connect(closeBtn.Activated, function()
     frame.Visible = false
     blocker.Visible = false
     reopenBtn.Visible = true
     setMovementLocked(false)
 end)
-reopenBtn.Activated:Connect(function()
+connect(reopenBtn.Activated, function()
     frame.Visible = true
     blocker.Visible = true
     reopenBtn.Visible = false
@@ -159,13 +174,13 @@ end)
 -- Kéo khung bằng thanh tiêu đề (chuột và cảm ứng)
 do
     local dragStart, startPos
-    titleBar.InputBegan:Connect(function(input)
+    connect(titleBar.InputBegan, function(input)
         if input.UserInputType == Enum.UserInputType.MouseButton1
             or input.UserInputType == Enum.UserInputType.Touch then
             dragStart, startPos = input.Position, frame.Position
         end
     end)
-    UserInputService.InputChanged:Connect(function(input)
+    connect(UserInputService.InputChanged, function(input)
         if dragStart and (input.UserInputType == Enum.UserInputType.MouseMovement
             or input.UserInputType == Enum.UserInputType.Touch) then
             local d = input.Position - dragStart
@@ -173,7 +188,7 @@ do
                                        startPos.Y.Scale, startPos.Y.Offset + d.Y)
         end
     end)
-    UserInputService.InputEnded:Connect(function(input)
+    connect(UserInputService.InputEnded, function(input)
         if input.UserInputType == Enum.UserInputType.MouseButton1
             or input.UserInputType == Enum.UserInputType.Touch then
             dragStart = nil
@@ -217,7 +232,7 @@ local function setStatus(text, isError)
     statusLabel.TextColor3 = isError and Color3.fromRGB(230, 100, 100) or Color3.fromRGB(170, 170, 180)
 end
 
-getKeyBtn.Activated:Connect(function()
+connect(getKeyBtn.Activated, function()
     getKeyBtn.Text = "Đang tạo..."
     local ok, body = pcall(function()
         return httpGet(GATE_URL .. "/api/session/start?uid=" .. uid .. "&device=" .. deviceId)
@@ -238,7 +253,7 @@ getKeyBtn.Activated:Connect(function()
     print("[TXA] Link lấy key: " .. decoded.url)
 end)
 
-confirmBtn.Activated:Connect(function()
+connect(confirmBtn.Activated, function()
     local key = keyBox.Text:gsub("%s+", "")
     if key == "" then
         setStatus("Chưa nhập key", true)
@@ -273,6 +288,13 @@ confirmBtn.Activated:Connect(function()
         return
     end
 
-    setMovementLocked(false)
-    gui:Destroy()
+    unloadCheckpoint()
 end)
+
+function unloadCheckpoint()
+    setMovementLocked(false)
+    for _, c in ipairs(connections) do c:Disconnect() end
+    table.clear(connections)
+    gui:Destroy()
+end
+env.TXA_Checkpoint_Unload = unloadCheckpoint
