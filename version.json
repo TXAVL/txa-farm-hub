@@ -1,8 +1,8 @@
 {
-  "version": "1.2.0",
+  "version": "1.3.0",
   "changelog": [
-    "Chuyển sang server gác cổng theo UserId",
-    "Script thật không còn public trên GitHub",
-    "Sửa lỗi hiện UserId trong thông báo từ chối"
+    "Chuyển sang hệ thống checkpoint + key (lấy key qua trang web, nhập lại trong game)",
+    "Key gắn với UserId và thiết bị (file cục bộ), hạn 24 giờ",
+    "UserId thử nghiệm được cấp key vĩnh viễn"
   ]
 }

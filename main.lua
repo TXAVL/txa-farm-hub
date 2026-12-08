@@ -1,29 +1,177 @@
 --[[
-  TXA Farm Hub — loader (bản gác cổng theo UserId)
-  Gửi UserId Roblox lên server riêng; server tự quyết định có trả code hay
-  không, dựa trên danh sách ALLOWED_USER_IDS của server.
+  TXA Farm Hub — loader (bản checkpoint + key)
+  1. Script tạo "checkpoint" trên server, nhận về 1 link /key.
+  2. Người chơi mở link đó trong trình duyệt, đợi 15 giây, bấm Lấy Key.
+  3. Người chơi dán key vào ô trong game, bấm Xác nhận.
+  4. Server kiểm tra UserId + key + "máy" (xem bên dưới) rồi mới trả code thật.
 
-  THẬT THÀ VỀ MỨC BẢO VỆ: cách này chặn được người ngoài tự ý lấy link
-  loadstring rồi dùng chùa. Nó KHÔNG chặn được người đã được cho phép tự lưu
-  lại code lúc đang chạy (bắt gói tin, dump bộ nhớ) rồi đưa cho người khác —
-  không có kỹ thuật phía client nào chặn được điều đó, vì máy họ cũng phải
-  đọc được code thì mới chạy nổi.
+  THẬT THÀ VỀ MỨC BẢO VỆ:
+  - "Máy" ở đây KHÔNG phải vân tay phần cứng thật. Nó là một chuỗi ngẫu
+    nhiên script tự sinh và lưu vào file cục bộ của executor (writefile).
+    Xoá file đó hoặc đổi executor là coi như "đổi máy" theo cách hiểu của
+    hệ thống này.
+  - Ai đã nhập đúng key và đang chạy script thì key đó vẫn hiện ra được
+    (đọc bộ nhớ, bắt gói tin) rồi đưa cho người khác dùng. Hệ thống chỉ
+    chặn người ngoài tự ý lấy link rồi dùng chùa, không chặn được người
+    đã có key chia sẻ lại.
 ]]
 
-local GATE_URL = "https://txa-bf.vercel.app/api/payload"
+local GATE_URL = "https://txa-bf.vercel.app"
 
 local player = game:GetService("Players").LocalPlayer
 local uid = tostring(player.UserId)
 
-local ok, body = pcall(function()
-    return game:HttpGet(GATE_URL .. "?uid=" .. uid .. "&t=" .. os.time())
-end)
-if not ok then
-    error("[TXA] Không gọi được server gác cổng: " .. tostring(body))
+---------------------------------------------------------------- DEVICE ID
+-- Lưu một chuỗi ngẫu nhiên vào file cục bộ để "nhận lại máy" giữa các lần chạy.
+local DEVICE_FILE = "txa_device_id.txt"
+
+local function randomDeviceId()
+    local chars = "abcdefghijklmnopqrstuvwxyz0123456789"
+    local out = {}
+    for i = 1, 24 do
+        local idx = math.random(1, #chars)
+        out[i] = chars:sub(idx, idx)
+    end
+    return table.concat(out)
 end
 
-local chunk, err = loadstring(body)
-if not chunk then
-    error("[TXA] Server trả dữ liệu không hợp lệ: " .. tostring(err))
+local function getDeviceId()
+    if readfile and isfile and writefile then
+        local ok, id = pcall(function()
+            if isfile(DEVICE_FILE) then
+                local existing = readfile(DEVICE_FILE):gsub("%s+", "")
+                if existing:match("^[a-z0-9]+$") and #existing >= 8 then
+                    return existing
+                end
+            end
+            local fresh = randomDeviceId()
+            writefile(DEVICE_FILE, fresh)
+            return fresh
+        end)
+        if ok then return id end
+    end
+    -- Executor không có file IO: dùng id tạm theo phiên, không nhớ được giữa 2 lần chạy
+    return "session-" .. randomDeviceId()
 end
-chunk()
+
+local deviceId = getDeviceId()
+
+---------------------------------------------------------------- GUI CHECKPOINT
+local function new(class, props, parent)
+    local obj = Instance.new(class)
+    for k, v in pairs(props) do obj[k] = v end
+    obj.Parent = parent
+    return obj
+end
+
+local gui = new("ScreenGui", { Name = "TXACheckpoint", ResetOnSpawn = false })
+local guiOk = not game:GetService("RunService"):IsStudio() and pcall(function()
+    gui.Parent = (gethui and gethui()) or game:GetService("CoreGui")
+end)
+if not guiOk then gui.Parent = player:WaitForChild("PlayerGui") end
+
+local frame = new("Frame", {
+    Size = UDim2.fromOffset(420, 260), Position = UDim2.new(0.5, -210, 0.5, -130),
+    BackgroundColor3 = Color3.fromRGB(20, 20, 24), BorderSizePixel = 0,
+}, gui)
+new("UICorner", {}, frame)
+new("TextLabel", {
+    Size = UDim2.new(1, 0, 0, 36), BackgroundTransparency = 1,
+    Text = "TXA Farm Hub — Checkpoint", Font = Enum.Font.GothamBold, TextSize = 16,
+    TextColor3 = Color3.fromRGB(235, 235, 240),
+}, frame)
+
+local statusLabel = new("TextLabel", {
+    Size = UDim2.new(1, -24, 0, 60), Position = UDim2.fromOffset(12, 40),
+    BackgroundTransparency = 1, Text = "Bấm \"Lấy Key\" để nhận link. Mở link đó trong trình duyệt.",
+    Font = Enum.Font.Gotham, TextSize = 13, TextWrapped = true,
+    TextColor3 = Color3.fromRGB(170, 170, 180), TextYAlignment = Enum.TextYAlignment.Top,
+}, frame)
+
+local getKeyBtn = new("TextButton", {
+    Size = UDim2.new(1, -24, 0, 36), Position = UDim2.fromOffset(12, 108),
+    BackgroundColor3 = Color3.fromRGB(63, 110, 230), Text = "Lấy Key",
+    Font = Enum.Font.GothamBold, TextSize = 14, TextColor3 = Color3.new(1, 1, 1),
+}, frame)
+new("UICorner", { CornerRadius = UDim.new(0, 8) }, getKeyBtn)
+
+local keyBox = new("TextBox", {
+    Size = UDim2.new(1, -24, 0, 36), Position = UDim2.fromOffset(12, 154),
+    BackgroundColor3 = Color3.fromRGB(32, 32, 38), BorderSizePixel = 0,
+    PlaceholderText = "Dán key vào đây", Text = "", ClearTextOnFocus = false,
+    Font = Enum.Font.Code, TextSize = 14, TextColor3 = Color3.new(1, 1, 1),
+}, frame)
+new("UICorner", { CornerRadius = UDim.new(0, 8) }, keyBox)
+
+local confirmBtn = new("TextButton", {
+    Size = UDim2.new(1, -24, 0, 36), Position = UDim2.fromOffset(12, 200),
+    BackgroundColor3 = Color3.fromRGB(46, 160, 90), Text = "Xác nhận",
+    Font = Enum.Font.GothamBold, TextSize = 14, TextColor3 = Color3.new(1, 1, 1),
+}, frame)
+new("UICorner", { CornerRadius = UDim.new(0, 8) }, confirmBtn)
+
+local checkpointToken = nil
+
+local function setStatus(text, isError)
+    statusLabel.Text = text
+    statusLabel.TextColor3 = isError and Color3.fromRGB(230, 100, 100) or Color3.fromRGB(170, 170, 180)
+end
+
+getKeyBtn.Activated:Connect(function()
+    getKeyBtn.Text = "Đang tạo..."
+    local ok, body = pcall(function()
+        return game:HttpGet(GATE_URL .. "/api/session/start?uid=" .. uid .. "&device=" .. deviceId)
+    end)
+    getKeyBtn.Text = "Lấy Key"
+    if not ok then
+        setStatus("Không gọi được server: " .. tostring(body), true)
+        return
+    end
+    local decoded = game:GetService("HttpService"):JSONDecode(body)
+    if not decoded.ok then
+        setStatus("Lỗi: " .. tostring(decoded.error), true)
+        return
+    end
+    checkpointToken = decoded.token
+    if setclipboard then pcall(setclipboard, decoded.url) end
+    setStatus("Đã copy link vào clipboard:\n" .. decoded.url .. "\nMở link đó, đợi 15s, bấm Lấy Key, rồi dán key vào ô bên dưới.")
+    print("[TXA] Link lấy key: " .. decoded.url)
+end)
+
+confirmBtn.Activated:Connect(function()
+    local key = keyBox.Text:gsub("%s+", "")
+    if key == "" then
+        setStatus("Chưa nhập key", true)
+        return
+    end
+    if not checkpointToken then
+        setStatus("Chưa có checkpoint. Bấm \"Lấy Key\" trước.", true)
+        return
+    end
+    confirmBtn.Text = "Đang kiểm tra..."
+    local ok, body = pcall(function()
+        return game:HttpGet(GATE_URL .. "/api/validate?uid=" .. uid
+            .. "&key=" .. key .. "&device=" .. deviceId .. "&token=" .. checkpointToken)
+    end)
+    confirmBtn.Text = "Xác nhận"
+    if not ok then
+        setStatus("Không gọi được server: " .. tostring(body), true)
+        return
+    end
+
+    local chunk, compileErr = loadstring(body)
+    if not chunk then
+        setStatus("Server trả dữ liệu không hợp lệ: " .. tostring(compileErr), true)
+        return
+    end
+
+    -- Khi bị từ chối, server trả về đúng 1 câu lệnh error("..."); khi hợp lệ,
+    -- server trả cả script thật nên chunk() sẽ không throw.
+    local runOk, runErr = pcall(chunk)
+    if not runOk then
+        setStatus(tostring(runErr), true)
+        return
+    end
+
+    gui:Destroy()
+end)
