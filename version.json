@@ -1,9 +1,9 @@
 {
-  "version": "2.0.0",
+  "version": "2.1.0",
   "changelog": [
-    "Làm mới hoàn toàn TXA Farm Hub v2.0.0: bố cục 7 tab theo nhóm chức năng chính, nền tối phẳng gọn sắc",
-    "Bộ điều khiển chuẩn: Toggle Switch, chọn nhanh < > mũi tên, Dropdown xổ cuộn, Stepper và Toast đáy màn hình",
-    "Thêm Auto Farm Boss, Auto Farm Rương, Gom Quái (Bring Mob), Auto Buso Haki, Chống AFK, ESP (Rương/Trái/Boss/Người chơi)",
-    "Dịch chuyển Đảo & NPC trực tiếp từ map hiện tại, chuyển Sea 1/2/3, Nhặt/Cất/Random Trái và lưu cấu hình vào thư mục TXAHub/"
+    "Bay chống rơi nước mượt hơn (khóa vận tốc 0 bằng BodyVelocity + giữ độ cao an toàn qua biển)",
+    "Tự khớp vị trí NPC nhận nhiệm vụ trực tiếp từ workspace.NPCs theo tên thật (GuideModule)",
+    "Thêm Chọn Server (Dropdown hiển thị người/ping/mã), Rejoin Server và Nhập toàn bộ 34 Giftcode",
+    "Thêm Auto Ken (Haki Quan Sát), Cất toàn bộ Trái trong Backpack vào kho, Gom Quái SimulationRadius và Full Dump chống treo"
   ]
 }
