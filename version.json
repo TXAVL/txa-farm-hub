@@ -1,9 +1,9 @@
 {
-  "version": "1.5.0",
+  "version": "2.0.0",
   "changelog": [
-    "Bật Auto Farm theo nhiệm vụ (Sea 1 / Sea 2 / Sea 3, mặc định Sea 2)",
-    "Cho chọn đảo farm tùy theo các đảo đã mở khóa theo Level + nút Bay tới đảo",
-    "Đánh M1 chuẩn Blox Fruits qua RE/RegisterAttack + RE/RegisterHit, tự chọn vũ khí theo ToolTip",
-    "Thêm Toast thông báo đáy màn hình cho toàn bộ nút bấm trong Hub"
+    "Làm mới hoàn toàn TXA Farm Hub v2.0.0: bố cục 7 tab theo nhóm chức năng chính, nền tối phẳng gọn sắc",
+    "Bộ điều khiển chuẩn: Toggle Switch, chọn nhanh < > mũi tên, Dropdown xổ cuộn, Stepper và Toast đáy màn hình",
+    "Thêm Auto Farm Boss, Auto Farm Rương, Gom Quái (Bring Mob), Auto Buso Haki, Chống AFK, ESP (Rương/Trái/Boss/Người chơi)",
+    "Dịch chuyển Đảo & NPC trực tiếp từ map hiện tại, chuyển Sea 1/2/3, Nhặt/Cất/Random Trái và lưu cấu hình vào thư mục TXAHub/"
   ]
 }
