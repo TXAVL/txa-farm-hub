@@ -1,9 +1,10 @@
 {
-  "version": "3.9.2",
+  "version": "3.9.3",
   "changelog": [
-    "Loader tự lưu phiên lấy link vào máy (txa_pending_token.json): lỡ vuốt tắt game / Android tự tắt Roblox khi chuyển qua trình duyệt vẫn mở lại dán key Xác nhận được ngay",
-    "Sửa lỗi không nhận được Quest Boss khi đang còn NV quái thường: khi bật Tự nhận Quest Boss sẽ tự hủy NV quái thường để nhận Quest Boss ngay",
-    "Sửa lỗi Boss không tụt máu bị báo kẹt & tưởng đã hạ Boss: hạ tầm quỹ đạo đánh Boss cho người thường (không hóa Phật) đánh trúng chuẩn, chỉ quay lại Auto Farm Level khi Boss thực sự đã chết"
+    "Tự dịch chuyển qua cổng (requestEntrance) cho Thành Phố Dưới Biển (Underwater City), Đảo Trời Trên và Tàu Ma — hết bay 60,000 stud giữa đại dương",
+    "Sửa lỗi chỉ tung chiêu hủy chiêu & đánh hụt khi HoverHeight cao: luôn đánh thường M1 trước, tung 1 chiêu giãn cách 2.2s, giới hạn độ cao <= 11 stud cho acc không hóa Phật",
+    "Tự ẩn nút Biến Hình Phật Tổ nếu acc không có trái Buddha, thay bằng hiển thị trái hiện tại & Auto Tung Chiêu theo trái của acc",
+    "Nâng cấp né chiêu Boss chủ động (lách trái/phải 20-22 stud + bay lên né AOE, rút hồi máu sớm < 45% HP) và giữ nguyên NV Boss khi lỡ chết hồi sinh (không tự đổi sang NV mới)"
   ],
-  "hash": "75192ec7de4b"
+  "hash": "6138e9bfc2cf"
 }
