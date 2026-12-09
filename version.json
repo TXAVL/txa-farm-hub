@@ -1,9 +1,7 @@
 {
-  "version": "4.1.0",
+  "version": "4.1.1",
   "changelog": [
-    "Tự động gửi trạng thái trực tiếp về server mỗi 1 phút (tự bật khi chạy script, tự ngắt & báo offline khi rời server): map/đảo, tọa độ, hoạt động, quest, tài nguyên (Level, Beli, Fragments, Bounty, trái, tộc, túi đồ) kèm phiên bản & mốc thời gian",
-    "Cơ chế chống tràn Vercel FOT: ghi đè gọn 1 file duy nhất, nén payload túi đồ, tự giãn 3 phút khi đứng yên và tự giới hạn chống spam phía server",
-    "Giữ nguyên nút tự bấm Gửi SV / Gửi Logs khi gặp lỗi để báo cáo đầy đủ 250 dòng log"
+    "Thêm Tự cất Trái vào Kho sau khi nhặt (Auto Store Fruit) — mặc định BẬT sẵn khi bật Tự nhặt Trái rơi trên map, tự cất ngay vào kho để không rơi mất khi treo máy (có chống spam 45s nếu kho đã có sẵn trái trùng)"
   ],
-  "hash": "15462be21754"
+  "hash": "f504d5d07c8d"
 }
