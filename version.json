@@ -1,7 +1,7 @@
 {
-  "version": "3.5.0",
+  "version": "3.6.0",
   "changelog": [
-    "Nâng cấp Auto Farm Boss (Tự động): tự săn hết toàn bộ Boss đang sống trong Sea hiện tại (kèm tự nhận Quest Boss tương ứng), đánh xong tự bay sang Boss tiếp theo và tự tuần tra các bãi Boss khi chưa thấy Boss",
-    "Danh sách Boss tự cập nhật realtime: hiện thẻ Boss đang sống ngay trong tab Farm và gắn nhãn [ĐANG SỐNG] / [Đang chờ] trong mục Chọn Boss"
+    "Thêm Auto Mở Khóa & Sang Sea 2 (Sea 1, Lv 700+): tự bay tới Nhà Tù gặp Military Detective lấy Chìa khóa -> tự cầm Chìa khóa bay ra Làng Băng mở cửa hang -> tự đánh Ice Admiral -> tự trả nhiệm vụ & bay ra Experienced Captain chuyển Sea 2",
+    "Thêm Auto Mở Khóa & Sang Sea 3 (Sea 2, Lv 1500+): tự kiểm tra Bartilo Quest (Swan Pirate / Jeremy), tự săn Don Swan / rip_indra (ZQuestProgress) và tự bay ra Mr. Captain chuyển Sea 3"
   ]
 }
