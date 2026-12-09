@@ -1,6 +1,6 @@
 {
-  "version": "3.3.4",
+  "version": "3.3.5",
   "changelog": [
-    "Rút chu kỳ tự kiểm tra bản cập nhật xuống 3 phút / lần (UPDATE_INTERVAL = 180) và đổi nút nổi TXA thành TXA* màu xanh khi phát hiện bản mới"
+    "Sửa triệt để lỗi đánh xong đứng im trên xác hồn quái: chỉ gom quái có quyền network ownership (tránh tạo xác hồn giả không mất máu), lọc xác đang mờ/đã chết và tự bỏ qua quái không giảm máu sau 3.5 giây để bay sang con khác ngay"
   ]
 }
