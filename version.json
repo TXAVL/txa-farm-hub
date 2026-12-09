@@ -1,9 +1,7 @@
 {
-  "version": "3.9.8",
+  "version": "3.9.9",
   "changelog": [
-    "Auto Farm Boss: chốt cứng 1 Boss mục tiêu duy nhất cho tới khi hạ xong (ưu tiên Boss đủ cấp nhận Quest), không còn nhảy tùm lum giữa nhiều Boss mỗi giây",
-    "Sửa lỗi máu yếu bay lên hồi máu xong quay lại bị tự hủy nhiệm vụ hoặc báo nhầm đã hạ Boss: đóng băng bộ đếm kẹt NV trong lúc hồi máu và chỉ xác nhận hạ Boss khi đứng sát bãi Boss (<= 180 stud) 3 giây liên tục",
-    "Nâng cấp né chiêu AOE Boss: phát hiện hoạt ảnh ra chiêu của Boss -> bật vọt lên +34 stud và lách ngang 28 stud để thoát hẳn phạm vi nổ AOE"
+    "Nâng cấp Né Chiêu Boss thành Bản Năng Vô Cực (Ultra Instinct): dịch chuyển tức thì chéo góc ~126° liên tục mỗi 0.20s quanh Boss (<= 95 stud an toàn không giật ngược) để né chiêu định hướng, đồng thời tự blink vọt cao +40 stud & ra xa 34 stud ngay khi Boss ra chiêu AOE rồi blink ngược lại đánh tiếp"
   ],
-  "hash": "5ed12214025f"
+  "hash": "31431a301cc1"
 }
