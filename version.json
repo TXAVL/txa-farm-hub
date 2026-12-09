@@ -1,7 +1,7 @@
 {
-  "version": "3.4.4",
+  "version": "3.5.0",
   "changelog": [
-    "Bay tới Đảo giờ đáp thẳng ra Bến Tàu / cổng ngoài trời của đảo (tránh bị nhốt trong Nhà Tù / công trình đóng cửa)",
-    "Nếu đang bị kẹt bên trong đảo (không ở bến tàu), bấm Bay tới Bến Tàu Đảo đã chọn sẽ tự bật noclip bay thẳng ra bến tàu ngoài trời"
+    "Nâng cấp Auto Farm Boss (Tự động): tự săn hết toàn bộ Boss đang sống trong Sea hiện tại (kèm tự nhận Quest Boss tương ứng), đánh xong tự bay sang Boss tiếp theo và tự tuần tra các bãi Boss khi chưa thấy Boss",
+    "Danh sách Boss tự cập nhật realtime: hiện thẻ Boss đang sống ngay trong tab Farm và gắn nhãn [ĐANG SỐNG] / [Đang chờ] trong mục Chọn Boss"
   ]
 }
