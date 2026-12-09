@@ -1,6 +1,7 @@
 {
-  "version": "3.6.1",
+  "version": "3.7.0",
   "changelog": [
-    "Thêm Auto Né Chiêu Boss (Lách Trái/Phải): bay lượn vòng tránh đòn bắn thẳng của Boss, tự lách ngang 28 stud + nâng cao né chiêu AOE khi Boss tung chiêu gây sát thương (áp dụng cho cả Auto Farm Boss và Ice Admiral)"
+    "Hiển thị thời hạn License realtime ở 3 nơi: trang chủ txa-bf.vercel.app (riêng từng người), mép trên thanh tiêu đề Hub và thanh nổi giữa góc trên màn hình game",
+    "Tài khoản kích hoạt Key VIP Vĩnh Viễn hiển thị nhãn VIP VĨNH VIỄN với hiệu ứng Rainbow Gradient chuyển màu liên tục (cả trên web lẫn trong game)"
   ]
 }
