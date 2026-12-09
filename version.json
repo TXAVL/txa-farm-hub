@@ -1,9 +1,8 @@
 {
-  "version": "3.9.4",
+  "version": "3.9.5",
   "changelog": [
-    "Khắc phục đánh thường M1 không gây sát thương cho acc không có Phật Tổ (hạ trần độ cao thực tế <= 9 stud khi đánh quái thường)",
-    "Khắc phục lỗi đứng khựng / đấm gió ngoài cổng nhà tù sau khi chết hồi sinh đánh Boss: tự xóa blacklist khi hồi sinh, siết tầm ra đòn Boss (<= 20 stud cho người thường, <= 38 stud cho Phật Tổ) và giữ né chiêu chủ động + rút hồi máu < 45% HP",
-    "Tự dịch chuyển qua cổng (requestEntrance) cho Thành Phố Dưới Biển (Underwater City), Đảo Trời Trên & Tàu Ma, tự ẩn nút Phật Tổ nếu acc không có trái Buddha"
+    "Sửa triệt để lỗi Fast Attack trên Mobile đánh ra hiệu ứng đá/đấm nhưng 0 sát thương: kết hợp gọi thêm tool:Activate() (đòn đánh thường M1 thật) song song với RegisterHit + giữ độ cao <= 9 stud cho acc không hóa Phật",
+    "Khắc phục đứng khựng / đấm gió ngoài cổng khi hồi sinh đánh Boss, né chiêu Boss chủ động & giữ nguyên NV Boss 8s sau hồi sinh"
   ],
-  "hash": "61a7c61684b4"
+  "hash": "0ba030ae2c9b"
 }
