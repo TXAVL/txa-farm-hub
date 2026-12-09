@@ -1,9 +1,9 @@
 {
-  "version": "3.9.0",
+  "version": "3.9.1",
   "changelog": [
-    "Thêm Auto Cày 300 Thông Thạo (Mastery) -> tự xoay 4 môn võ nền (Chân Đen, Điện Giật, Karate Người Cá, Long Trảo) lên 300 Mastery và tự mua Superhuman ở Sea 2/3",
-    "Sửa lỗi Random Trái (Gacha / Cousin) báo nil: tự kiểm tra Cousin/Check, nhận diện chính xác tên Trái vừa quay ra trong Backpack hoặc báo rõ lý do hồi chiêu 2h / thiếu Beli",
-    "Bổ sung Việt hóa Boss Đô Đốc Băng (Ice Admiral - Sea 1)"
+    "Hỏi xác nhận đánh Boss đảo: khi đang Auto Farm Level đủ cấp và Boss đảo đó xuất hiện -> hiện hộp thoại xác nhận chuyển sang đánh Boss (tắt Farm Level, đánh xong tự bật lại Farm Level)",
+    "Sửa lỗi Auto Farm Boss bay/tele lung tung: ưu tiên bay thẳng tới Boss đang sống (kể cả trong ReplicatedStorage), tuần tra đợi tới nơi mới đổi đảo, nhận Quest Boss từ xa 0.1s",
+    "Sửa lỗi hóa Phật Tổ (Buddha) bị kẹt tường: noclip toàn bộ BasePart bên trong nhân vật bằng cache tối ưu (không tụt FPS), siết quỹ đạo đánh Boss gọn hơn & giữ độ cao an toàn"
   ],
-  "hash": "92b5b8590572"
+  "hash": "bf012458ea5c"
 }
