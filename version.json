@@ -1,8 +1,6 @@
 {
-  "version": "3.4.0",
+  "version": "3.4.1",
   "changelog": [
-    "Thêm Auto Biến Hình Phật Tổ (Buddha Z): tự hóa khổng lồ tăng giảm sát thương & tầm đánh rồi tự chuyển lại vũ khí đánh Boss/quái",
-    "Thêm Auto Bay Cao Hồi Máu (< 30% HP): tự rút lên trời khi máu thấp cho tới khi hồi >= 68% rồi lao xuống đánh tiếp (chống chết khi săn Boss)",
-    "Việt hóa toàn bộ Chỉ số (Phòng Thủ / Cận Chiến / Kiếm / Súng / Trái), Chiêu thức Z/X/C/V/F, Chế độ Farm Đặc Biệt và toàn bộ vật phẩm tab Cửa Hàng"
+    "Sửa lỗi báo nhầm dính Combat khi bấm chuyển Sea (do PlayerGui.Main.InCombat luôn Visible dù đang trong suốt): chỉ chờ khi chính server trả lỗi Combat và in rõ phản hồi của lệnh TravelMain/Dressrosa/Zou"
   ]
 }
