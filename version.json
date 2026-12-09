@@ -1,7 +1,7 @@
 {
-  "version": "4.2.0",
+  "version": "4.2.1",
   "changelog": [
-    "Nâng cấp Auto Raid 100% tự động (Sea 2/3): tự mua Chip Raid (mặc định Flame 100k Beli, chọn được 12 loại Chip), tự bay vào buồng bấm nút xanh khởi động, tự hóa Phật Tổ & né hồi máu khi quét Đảo 1 -> Đảo 5 kiếm 1,000 Fragments/trận"
+    "Fix lỗi khởi tạo giao diện v4.2.0 (RAID_CHIP_LABELS bị khai báo trong block do..end khiến Hub dừng giữa Tab 2 và giữ lại bảng nhập key)"
   ],
-  "hash": "0a6ff1c2db60"
+  "hash": "a6c460b9ec3e"
 }
