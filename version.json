@@ -1,7 +1,7 @@
 {
-  "version": "3.4.2",
+  "version": "3.4.3",
   "changelog": [
-    "Việt hóa toàn bộ tên đảo Sea 1 / Sea 2 / Sea 3 (song ngữ kèm tên gốc) ở cả mục Chọn Đảo Farm và Dịch Chuyển",
-    "Thêm nút Kiểm tra tiến độ mở khóa Sea 2 (DressrosaQuestProgress) ngay trong tab Dịch Chuyển"
+    "Nút Chuyển Sea hiển thị động theo thực tế: chỉ hiện các Sea đã mở khóa và khác Sea hiện tại (không hiện cố định cả 3 nút)",
+    "Tự động cập nhật trạng thái mở khóa Sea 1/2/3 realtime mỗi 5 giây (kiểm tra Level, DressrosaQuestProgress và ZQuestProgress)"
   ]
 }
