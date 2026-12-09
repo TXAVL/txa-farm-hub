@@ -1,7 +1,7 @@
 {
-  "version": "4.1.1",
+  "version": "4.2.0",
   "changelog": [
-    "Thêm Tự cất Trái vào Kho sau khi nhặt (Auto Store Fruit) — mặc định BẬT sẵn khi bật Tự nhặt Trái rơi trên map, tự cất ngay vào kho để không rơi mất khi treo máy (có chống spam 45s nếu kho đã có sẵn trái trùng)"
+    "Nâng cấp Auto Raid 100% tự động (Sea 2/3): tự mua Chip Raid (mặc định Flame 100k Beli, chọn được 12 loại Chip), tự bay vào buồng bấm nút xanh khởi động, tự hóa Phật Tổ & né hồi máu khi quét Đảo 1 -> Đảo 5 kiếm 1,000 Fragments/trận"
   ],
-  "hash": "f504d5d07c8d"
+  "hash": "0a6ff1c2db60"
 }
