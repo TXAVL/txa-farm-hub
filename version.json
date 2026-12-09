@@ -1,6 +1,7 @@
 {
-  "version": "3.4.1",
+  "version": "3.4.2",
   "changelog": [
-    "Sửa lỗi báo nhầm dính Combat khi bấm chuyển Sea (do PlayerGui.Main.InCombat luôn Visible dù đang trong suốt): chỉ chờ khi chính server trả lỗi Combat và in rõ phản hồi của lệnh TravelMain/Dressrosa/Zou"
+    "Việt hóa toàn bộ tên đảo Sea 1 / Sea 2 / Sea 3 (song ngữ kèm tên gốc) ở cả mục Chọn Đảo Farm và Dịch Chuyển",
+    "Thêm nút Kiểm tra tiến độ mở khóa Sea 2 (DressrosaQuestProgress) ngay trong tab Dịch Chuyển"
   ]
 }
