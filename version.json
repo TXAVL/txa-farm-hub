@@ -1,9 +1,9 @@
 {
-  "version": "3.8.0",
+  "version": "3.8.1",
   "changelog": [
-    "Giao diện nhập key trong game thiết kế lại (3 bước, nút Sao chép/Dán, trạng thái ngay trong khung) đồng bộ với trang web lấy key",
-    "Biểu tượng chữ T thay cho chữ TXA ở nút thu nhỏ, tiêu đề Hub và cửa sổ nhập key",
-    "Thêm hiển thị FPS (bật/tắt) ở góc màn hình và trong Hub; thêm Fix Lag (tắt hiệu ứng/bóng đổ, tự khôi phục) và Dọn bộ nhớ",
-    "Farm theo quest: ưu tiên đúng tên quái, hiện tiến độ x/y, tự làm mới nhiệm vụ khi kẹt 45s; ESP có tầm tối đa và ESP quái nhiệm vụ"
+    "Auto Quest: nhận nhiệm vụ từ xa ngay (không mất công bay ra NPC), tự chuyển sang NV cấp cao hơn khi đủ level, hiện Toast báo đang đợi quái hồi sinh khi hết quái trong vùng",
+    "Sửa ESP không hiện: chuyển BillboardGui vào TXA_ESP_Container trong CoreGui/PlayerGui, nhận diện Boss theo BOSS_DB + nền nhãn tối dễ đọc",
+    "Dịch thanh License + FPS lên sát đỉnh màn hình (IgnoreGuiInset = true, Y = 4)",
+    "Tối ưu FPS & nâng cấp Fix Lag mạnh: giảm tải Rainbow Gradient & Noclip 60Hz, tắt CastShadow, cỏ 3D, Decal/Texture và đưa map về SmoothPlastic (tự khôi phục khi tắt)"
   ]
 }
