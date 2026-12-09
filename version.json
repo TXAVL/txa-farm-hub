@@ -1,7 +1,9 @@
 {
-  "version": "3.9.9",
+  "version": "4.0.0",
   "changelog": [
-    "Nâng cấp Né Chiêu Boss thành Bản Năng Vô Cực (Ultra Instinct): dịch chuyển tức thì chéo góc ~126° liên tục mỗi 0.20s quanh Boss (<= 95 stud an toàn không giật ngược) để né chiêu định hướng, đồng thời tự blink vọt cao +40 stud & ra xa 34 stud ngay khi Boss ra chiêu AOE rồi blink ngược lại đánh tiếp"
+    "Fix triệt để nhân vật xoay vòng/lộn ngược khi bật tắt farm hoặc chuyển chế độ (giữ góc thẳng đứng yaw-only khi blink & dừng bay)",
+    "Tự động hóa Phật Tổ (Buddha Z) TRƯỚC khi áp sát và né chiêu Boss để có ngay tầm đánh rộng & chống chết",
+    "Fix lỗi crash Superhuman (thiếu BeliPath/FragPath & bảo vệ nil trong hàm resolve)"
   ],
-  "hash": "d955139e3479"
+  "hash": "589418df5216"
 }
