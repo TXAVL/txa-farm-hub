@@ -1,9 +1,9 @@
 {
-  "version": "4.0.1",
+  "version": "4.1.0",
   "changelog": [
-    "Fix gom quái xuyên tường/xà lim ở Nhà Tù (Raycast kiểm tra vật cản) + hạ độ cao đánh thường không Phật xuống <= 7 stud & chỉ đếm chống kẹt 5s khi đã ở trong tầm đánh",
-    "Tự hóa Phật Tổ (Buddha Z) trước khi áp sát quái ở Auto Farm Level để tránh bị Boss đứng cạnh đánh sốc chết",
-    "Fix spam log đổi môn võ Superhuman mỗi 2.5s (tự cất vũ khí trước khi đổi, ghi rõ phản hồi server và nghỉ 20s nếu chưa đổi được)"
+    "Tự động gửi trạng thái trực tiếp về server mỗi 1 phút (tự bật khi chạy script, tự ngắt & báo offline khi rời server): map/đảo, tọa độ, hoạt động, quest, tài nguyên (Level, Beli, Fragments, Bounty, trái, tộc, túi đồ) kèm phiên bản & mốc thời gian",
+    "Cơ chế chống tràn Vercel FOT: ghi đè gọn 1 file duy nhất, nén payload túi đồ, tự giãn 3 phút khi đứng yên và tự giới hạn chống spam phía server",
+    "Giữ nguyên nút tự bấm Gửi SV / Gửi Logs khi gặp lỗi để báo cáo đầy đủ 250 dòng log"
   ],
-  "hash": "dee06b94ab36"
+  "hash": "15462be21754"
 }
