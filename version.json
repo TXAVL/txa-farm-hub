@@ -1,8 +1,8 @@
 {
-  "version": "3.9.5",
+  "version": "3.9.6",
   "changelog": [
-    "Sửa triệt để lỗi Fast Attack trên Mobile đánh ra hiệu ứng đá/đấm nhưng 0 sát thương: kết hợp gọi thêm tool:Activate() (đòn đánh thường M1 thật) song song với RegisterHit + giữ độ cao <= 9 stud cho acc không hóa Phật",
-    "Khắc phục đứng khựng / đấm gió ngoài cổng khi hồi sinh đánh Boss, né chiêu Boss chủ động & giữ nguyên NV Boss 8s sau hồi sinh"
+    "Sửa lỗi bựa khi máu thấp trên Thượng Đảo Trời (Y=5550) bị tụt xuống Y=320 rồi tưởng nhầm đã hạ Boss: giữ cố định Y+100 ngay trên đảo hiện tại và chặn 6s sau khi hồi máu xong mới kiểm tra Boss chết",
+    "Bổ sung Boss Lightning God (Thần Sấm bản cập nhật mới) vào BOSS_DB và bảng Việt hóa"
   ],
-  "hash": "17b6d9f8379f"
+  "hash": "f4dad39c6766"
 }
