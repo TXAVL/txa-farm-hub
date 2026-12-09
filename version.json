@@ -1,7 +1,9 @@
 {
-  "version": "3.8.2",
+  "version": "3.9.0",
   "changelog": [
-    "Việt hóa toàn bộ tên Quái (86 loại Sea 1/2/3) và Boss (28+ Boss & Tinh Anh) theo đúng bản dịch trong game Blox Fruits trên menu Chọn Boss, ESP, Logs và Toast"
+    "Thêm Auto Cày 300 Thông Thạo (Mastery) -> tự xoay 4 môn võ nền (Chân Đen, Điện Giật, Karate Người Cá, Long Trảo) lên 300 Mastery và tự mua Superhuman ở Sea 2/3",
+    "Sửa lỗi Random Trái (Gacha / Cousin) báo nil: tự kiểm tra Cousin/Check, nhận diện chính xác tên Trái vừa quay ra trong Backpack hoặc báo rõ lý do hồi chiêu 2h / thiếu Beli",
+    "Bổ sung Việt hóa Boss Đô Đốc Băng (Ice Admiral - Sea 1)"
   ],
-  "hash": "89e385462451"
+  "hash": "92b5b8590572"
 }
