@@ -1,9 +1,9 @@
 {
-  "version": "4.0.0",
+  "version": "4.0.1",
   "changelog": [
-    "Fix triệt để nhân vật xoay vòng/lộn ngược khi bật tắt farm hoặc chuyển chế độ (giữ góc thẳng đứng yaw-only khi blink & dừng bay)",
-    "Tự động hóa Phật Tổ (Buddha Z) TRƯỚC khi áp sát và né chiêu Boss để có ngay tầm đánh rộng & chống chết",
-    "Fix lỗi crash Superhuman (thiếu BeliPath/FragPath & bảo vệ nil trong hàm resolve)"
+    "Fix gom quái xuyên tường/xà lim ở Nhà Tù (Raycast kiểm tra vật cản) + hạ độ cao đánh thường không Phật xuống <= 7 stud & chỉ đếm chống kẹt 5s khi đã ở trong tầm đánh",
+    "Tự hóa Phật Tổ (Buddha Z) trước khi áp sát quái ở Auto Farm Level để tránh bị Boss đứng cạnh đánh sốc chết",
+    "Fix spam log đổi môn võ Superhuman mỗi 2.5s (tự cất vũ khí trước khi đổi, ghi rõ phản hồi server và nghỉ 20s nếu chưa đổi được)"
   ],
-  "hash": "589418df5216"
+  "hash": "dee06b94ab36"
 }
