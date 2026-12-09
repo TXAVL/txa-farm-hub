@@ -1,9 +1,9 @@
 {
-  "version": "3.9.1",
+  "version": "3.9.2",
   "changelog": [
-    "Hỏi xác nhận đánh Boss đảo: khi đang Auto Farm Level đủ cấp và Boss đảo đó xuất hiện -> hiện hộp thoại xác nhận chuyển sang đánh Boss (tắt Farm Level, đánh xong tự bật lại Farm Level)",
-    "Sửa lỗi Auto Farm Boss bay/tele lung tung: ưu tiên bay thẳng tới Boss đang sống (kể cả trong ReplicatedStorage), tuần tra đợi tới nơi mới đổi đảo, nhận Quest Boss từ xa 0.1s",
-    "Sửa lỗi hóa Phật Tổ (Buddha) bị kẹt tường: noclip toàn bộ BasePart bên trong nhân vật bằng cache tối ưu (không tụt FPS), siết quỹ đạo đánh Boss gọn hơn & giữ độ cao an toàn"
+    "Loader tự lưu phiên lấy link vào máy (txa_pending_token.json): lỡ vuốt tắt game / Android tự tắt Roblox khi chuyển qua trình duyệt vẫn mở lại dán key Xác nhận được ngay",
+    "Sửa lỗi không nhận được Quest Boss khi đang còn NV quái thường: khi bật Tự nhận Quest Boss sẽ tự hủy NV quái thường để nhận Quest Boss ngay",
+    "Sửa lỗi Boss không tụt máu bị báo kẹt & tưởng đã hạ Boss: hạ tầm quỹ đạo đánh Boss cho người thường (không hóa Phật) đánh trúng chuẩn, chỉ quay lại Auto Farm Level khi Boss thực sự đã chết"
   ],
-  "hash": "bf012458ea5c"
+  "hash": "75192ec7de4b"
 }
