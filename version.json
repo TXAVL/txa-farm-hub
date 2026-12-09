@@ -1,8 +1,8 @@
 {
-  "version": "3.9.6",
+  "version": "3.9.7",
   "changelog": [
-    "Sửa lỗi bựa khi máu thấp trên Thượng Đảo Trời (Y=5550) bị tụt xuống Y=320 rồi tưởng nhầm đã hạ Boss: giữ cố định Y+100 ngay trên đảo hiện tại và chặn 6s sau khi hồi máu xong mới kiểm tra Boss chết",
-    "Bổ sung Boss Lightning God (Thần Sấm bản cập nhật mới) vào BOSS_DB và bảng Việt hóa"
+    "Cửa Hàng 1-Click: mua Võ (hoặc bấm lại võ đã sở hữu) tự động đổi & trang bị thẳng vào tay nhân vật (EquipTool), không còn chỉ báo 'Đã sở hữu'",
+    "Cửa Hàng Kiếm & Súng: mua xong hoặc đã sở hữu tự gọi LoadItem từ kho và cầm thẳng lên tay"
   ],
-  "hash": "f4dad39c6766"
+  "hash": "c028485e5dc7"
 }
