@@ -1,7 +1,6 @@
 {
-  "version": "3.6.0",
+  "version": "3.6.1",
   "changelog": [
-    "Thêm Auto Mở Khóa & Sang Sea 2 (Sea 1, Lv 700+): tự bay tới Nhà Tù gặp Military Detective lấy Chìa khóa -> tự cầm Chìa khóa bay ra Làng Băng mở cửa hang -> tự đánh Ice Admiral -> tự trả nhiệm vụ & bay ra Experienced Captain chuyển Sea 2",
-    "Thêm Auto Mở Khóa & Sang Sea 3 (Sea 2, Lv 1500+): tự kiểm tra Bartilo Quest (Swan Pirate / Jeremy), tự săn Don Swan / rip_indra (ZQuestProgress) và tự bay ra Mr. Captain chuyển Sea 3"
+    "Thêm Auto Né Chiêu Boss (Lách Trái/Phải): bay lượn vòng tránh đòn bắn thẳng của Boss, tự lách ngang 28 stud + nâng cao né chiêu AOE khi Boss tung chiêu gây sát thương (áp dụng cho cả Auto Farm Boss và Ice Admiral)"
   ]
 }
