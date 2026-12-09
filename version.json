@@ -1,10 +1,7 @@
 {
-  "version": "3.8.1",
+  "version": "3.8.2",
   "changelog": [
-    "Auto Quest: nhận nhiệm vụ từ xa ngay (không mất công bay ra NPC), tự chuyển sang NV cấp cao hơn khi đủ level, hiện Toast báo đang đợi quái hồi sinh khi hết quái trong vùng",
-    "Sửa ESP không hiện: chuyển BillboardGui vào TXA_ESP_Container trong CoreGui/PlayerGui, nhận diện Boss theo BOSS_DB + nền nhãn tối dễ đọc",
-    "Dịch thanh License + FPS lên sát đỉnh màn hình (IgnoreGuiInset = true, Y = 4)",
-    "Tối ưu FPS & nâng cấp Fix Lag mạnh: giảm tải Rainbow Gradient & Noclip 60Hz, tắt CastShadow, cỏ 3D, Decal/Texture và đưa map về SmoothPlastic (tự khôi phục khi tắt)"
+    "Việt hóa toàn bộ tên Quái (86 loại Sea 1/2/3) và Boss (28+ Boss & Tinh Anh) theo đúng bản dịch trong game Blox Fruits trên menu Chọn Boss, ESP, Logs và Toast"
   ],
-  "hash": "30073542cabe"
+  "hash": "ca549a89e90a"
 }
