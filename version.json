@@ -1,6 +1,8 @@
 {
-  "version": "3.3.5",
+  "version": "3.4.0",
   "changelog": [
-    "Sửa triệt để lỗi đánh xong đứng im trên xác hồn quái: chỉ gom quái có quyền network ownership (tránh tạo xác hồn giả không mất máu), lọc xác đang mờ/đã chết và tự bỏ qua quái không giảm máu sau 3.5 giây để bay sang con khác ngay"
+    "Thêm Auto Biến Hình Phật Tổ (Buddha Z): tự hóa khổng lồ tăng giảm sát thương & tầm đánh rồi tự chuyển lại vũ khí đánh Boss/quái",
+    "Thêm Auto Bay Cao Hồi Máu (< 30% HP): tự rút lên trời khi máu thấp cho tới khi hồi >= 68% rồi lao xuống đánh tiếp (chống chết khi săn Boss)",
+    "Việt hóa toàn bộ Chỉ số (Phòng Thủ / Cận Chiến / Kiếm / Súng / Trái), Chiêu thức Z/X/C/V/F, Chế độ Farm Đặc Biệt và toàn bộ vật phẩm tab Cửa Hàng"
   ]
 }
