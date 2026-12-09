@@ -1,10 +1,9 @@
 {
-  "version": "3.9.3",
+  "version": "3.9.4",
   "changelog": [
-    "Tự dịch chuyển qua cổng (requestEntrance) cho Thành Phố Dưới Biển (Underwater City), Đảo Trời Trên và Tàu Ma — hết bay 60,000 stud giữa đại dương",
-    "Sửa lỗi chỉ tung chiêu hủy chiêu & đánh hụt khi HoverHeight cao: luôn đánh thường M1 trước, tung 1 chiêu giãn cách 2.2s, giới hạn độ cao <= 11 stud cho acc không hóa Phật",
-    "Tự ẩn nút Biến Hình Phật Tổ nếu acc không có trái Buddha, thay bằng hiển thị trái hiện tại & Auto Tung Chiêu theo trái của acc",
-    "Nâng cấp né chiêu Boss chủ động (lách trái/phải 20-22 stud + bay lên né AOE, rút hồi máu sớm < 45% HP) và giữ nguyên NV Boss khi lỡ chết hồi sinh (không tự đổi sang NV mới)"
+    "Khắc phục đánh thường M1 không gây sát thương cho acc không có Phật Tổ (hạ trần độ cao thực tế <= 9 stud khi đánh quái thường)",
+    "Khắc phục lỗi đứng khựng / đấm gió ngoài cổng nhà tù sau khi chết hồi sinh đánh Boss: tự xóa blacklist khi hồi sinh, siết tầm ra đòn Boss (<= 20 stud cho người thường, <= 38 stud cho Phật Tổ) và giữ né chiêu chủ động + rút hồi máu < 45% HP",
+    "Tự dịch chuyển qua cổng (requestEntrance) cho Thành Phố Dưới Biển (Underwater City), Đảo Trời Trên & Tàu Ma, tự ẩn nút Phật Tổ nếu acc không có trái Buddha"
   ],
-  "hash": "6138e9bfc2cf"
+  "hash": "61a7c61684b4"
 }
