@@ -14,3 +14,6 @@ __pycache__/
 *.mp4
 studio_test_harness.lua
 .claude/
+docs/
+gate-tests/
+tools/
