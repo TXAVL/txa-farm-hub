@@ -1,8 +1,8 @@
 {
-  "version": "4.3.3",
+  "version": "4.4.0",
   "changelog": [
-    "Thêm Cảnh báo PvP tự động: khi bị người chơi khác đánh chết lập tức hiện Toast đỏ + ghi Logs rõ tên người đánh (khuyên đổi server ít người)",
-    "Fix đứng đơ ở bờ tường nhiệm vụ ẩn Saber bước 5: kiểm tra nếu cửa bí mật đã mở thì vào thẳng bước 6 đánh Boss, đồng thời ép chạm ổ khóa bằng CFrame + MoveTo + firetouchinterest để mở cửa chắc chắn"
+    "Nâng cấp luồng Hoạt động trên /admin: tự tóm gọn trạng thái đang làm gì (Farm Level, Farm Boss, Đang lọ, Đứng chờ, Rời server) kèm Sea/Đảo/Level thay vì chỉ hiện Vào game thành công",
+    "Gửi sự kiện chi tiết hộp thoại Boss lên /admin: báo ngay khi Hiện hộp thoại Boss, người chơi Bấm Đánh Boss hay Bỏ qua hộp thoại, thời gian Hạ gục Boss thành công (và tự quay lại Farm Level), cộng thêm cảnh báo Bị PvP đánh chết"
   ],
-  "hash": "3b03606a64b3"
+  "hash": "8cf5f49bf9e0"
 }
