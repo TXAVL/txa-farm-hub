@@ -1,8 +1,9 @@
 {
-  "version": "4.6.3",
+  "version": "4.6.4",
   "changelog": [
-    "Thêm tia hiển thị Gom Quái (ShowBringLine) có công tắc bật/tắt & nút (?) giải thích: dùng pool cố định tối đa 8 tia Beam 1-segment siêu nhẹ, cập nhật mỗi 0.12s, tự ẩn khi dừng farm để không lag game",
-    "Thêm Chống PvP khi đang Farm (AntiPvP): tự phát hiện trạng thái In Combat hoặc kẻ phá farm áp sát khi khiên PvP 15p đã hết -> bay vọt lên trời (+380 stud) né giao tranh an toàn, kèm tùy chọn Tự đổi Server ít người khi bị phá PvP (chờ hết In Combat để không mất Bounty)"
+    "Fix lỗi hiển thị lặp 2 lần nhóm Chống Admin / Chống PvP / Tự đổi Server ở Tab Cài Đặt Farm",
+    "Fix lỗi đang bật Auto Farm bị chặn bàn phím / không bấm được Chat và ô nhập số trên mobile: bỏ VirtualUser click góc (0,0) khi FastAttack đang chạy & tạm dừng mọi phím/click giả khi đang mở Hub hoặc đang mở bàn phím (GetFocusedTextBox)",
+    "Chỉnh bước nhảy nút -/+ của Điểm mỗi lần (Auto Cộng Chỉ Số) thành ±5 điểm thay vì ±10"
   ],
-  "hash": "fc75e0a585c2"
+  "hash": "2e0b8edf35bf"
 }
