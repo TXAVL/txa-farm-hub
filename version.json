@@ -3,5 +3,5 @@
   "changelog": [
     "Fix lỗi Auto Saber bước 3 (Cốc hứng nước Đảo Tuyết) bị nhảy ra nhảy vào liên tục: giữ trạng thái cốc đầy bền vững, tự gọi FillCup + đứng yên đủ 4 giây dưới giọt nước rồi mới bay lên nộp cho Ông Già Ốm"
   ],
-  "hash": "9375c0c883da"
+  "hash": "f30e4dd47438"
 }
