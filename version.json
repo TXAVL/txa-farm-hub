@@ -1,8 +1,10 @@
 {
-  "version": "4.5.2",
+  "version": "4.6.0",
   "changelog": [
-    "Tối ưu kiến trúc nội bộ: gom 45 biến cục bộ Luau vào bảng UI & W (hạ số biến top-level từ 155 xuống 110 / trần 200) giúp script nhẹ, ổn định và dễ mở rộng thêm tính năng",
-    "Gộp router Serverless Functions trên Vercel Hobby từ 11/12 xuống còn 8/12 (giải phóng 4 slot trống, xóa file payload.js thừa, giữ nguyên 100% đường dẫn API cũ)"
+    "Thêm Auto Farm Nguyên Liệu (Sea 1/2/3 — 23 nguyên liệu: Cánh Thiên Thần, Lông Người Tuyết, Quặng Dung Nham, Đuôi Cá, Mảnh Bóng Tối, Sừng Ma Cà Rồng, Chất Phóng Xạ, Vảy Rồng, Bột Ca Cao, Ma Hỏa...)",
+    "Thêm Auto Nhà Máy (Auto Factory — Sea 2): tự bay vào đánh Core mỗi 1h30p nhận Trái Ác Quỷ miễn phí",
+    "Thêm Tự Thức Tỉnh Trái sau khi xong Đảo 5 Raid (Auto Awaken Fruit)",
+    "Thêm Chống Admin/Staff Blox Fruits (AntiAdmin): tự phát hiện Admin vào server và thoát an toàn"
   ],
-  "hash": "cdbd21316714"
+  "hash": "433e0f938b8d"
 }
