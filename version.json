@@ -1,9 +1,8 @@
 {
-  "version": "4.5.1",
+  "version": "4.5.2",
   "changelog": [
-    "Fix triệt để lỗi mất Key / Sai thiết bị trên Android khi Roblox tự đổi GetClientId(): bỏ GetClientId khỏi deviceId và tự khớp theo đuôi localId bền vững trên server",
-    "Tăng tốc fallback kiểm tra key cũ bằng đọc song song theo lô 15 phiên",
-    "Fix Dịch chuyển tới Bạn Bè bị kéo ngược về chỗ cũ (chỉ hiện Bạn Bè trong cùng Sea/server; <= 90 stud tele tức thì, > 90 stud bay tốc độ cao chống anti-teleport kéo ngược)"
+    "Tối ưu kiến trúc nội bộ: gom 45 biến cục bộ Luau vào bảng UI & W (hạ số biến top-level từ 155 xuống 110 / trần 200) giúp script nhẹ, ổn định và dễ mở rộng thêm tính năng",
+    "Gộp router Serverless Functions trên Vercel Hobby từ 11/12 xuống còn 8/12 (giải phóng 4 slot trống, xóa file payload.js thừa, giữ nguyên 100% đường dẫn API cũ)"
   ],
-  "hash": "6b6269076e35"
+  "hash": "452d4dbab1bb"
 }
