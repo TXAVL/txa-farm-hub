@@ -4,5 +4,5 @@
     "Thêm tia hiển thị Gom Quái (ShowBringLine) có công tắc bật/tắt & nút (?) giải thích: dùng pool cố định tối đa 8 tia Beam 1-segment siêu nhẹ, cập nhật mỗi 0.12s, tự ẩn khi dừng farm để không lag game",
     "Thêm Chống PvP khi đang Farm (AntiPvP): tự phát hiện trạng thái In Combat hoặc kẻ phá farm áp sát khi khiên PvP 15p đã hết -> bay vọt lên trời (+380 stud) né giao tranh an toàn, kèm tùy chọn Tự đổi Server ít người khi bị phá PvP (chờ hết In Combat để không mất Bounty)"
   ],
-  "hash": "064539589238"
+  "hash": "9c375098d1af"
 }
