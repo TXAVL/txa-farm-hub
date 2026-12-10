@@ -4,5 +4,5 @@
     "Nâng cấp luồng Hoạt động trên /admin: tự tóm gọn trạng thái đang làm gì (Farm Level, Farm Boss, Đang lọ, Đứng chờ, Rời server) kèm Sea/Đảo/Level thay vì chỉ hiện Vào game thành công",
     "Gửi sự kiện chi tiết hộp thoại Boss lên /admin: báo ngay khi Hiện hộp thoại Boss, người chơi Bấm Đánh Boss hay Bỏ qua hộp thoại, thời gian Hạ gục Boss thành công (và tự quay lại Farm Level), cộng thêm cảnh báo Bị PvP đánh chết"
   ],
-  "hash": "8cf5f49bf9e0"
+  "hash": "fe28e51b790a"
 }
