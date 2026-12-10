@@ -1,7 +1,9 @@
 {
-  "version": "4.4.1",
+  "version": "4.5.0",
   "changelog": [
-    "Fix lỗi Auto Haki Quan Sát (Ken) & Haki Vũ Trang (Buso) không tự bật lại sau khi hồi xong: thêm vòng lặp nền kiểm tra mỗi 2 giây để tự bật lại ngay lập tức (kể cả khi đang chơi tay, di chuyển hoặc chờ quái hồi sinh)"
+    "Fix triệt để Auto Đánh Quái & Auto Đánh Boss không tự đánh trên điện thoại/không Phật Tổ: sửa triggerAutoClick dùng ClickButton1 (nhấn-nhả chuẩn thay vì giữ chết 1 lần), hạ độ cao không Phật xuống <= 5 stud + xoay mặt hướng quái + thu gọn vòng Boss không Phật xuống 6.5 stud",
+    "Fix lỗi dán lại Key còn hạn bị từ chối / bắt get key lại: tự lập chỉ mục mọi key 24h và quét fallback theo UID+Key khi mất token hoặc lỡ bấm Tạo lại link",
+    "Nâng cấp Anti-AFK mạnh: vô hiệu hóa kick Idled mặc định (getconnections) + tự gửi xung chống AFK mỗi 90 giây"
   ],
-  "hash": "31ea92bdb92c"
+  "hash": "fe6cc7c3a91e"
 }
