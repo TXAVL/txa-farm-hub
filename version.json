@@ -1,9 +1,9 @@
 {
-  "version": "4.6.4",
+  "version": "4.6.5",
   "changelog": [
-    "Fix lỗi hiển thị lặp 2 lần nhóm Chống Admin / Chống PvP / Tự đổi Server ở Tab Cài Đặt Farm",
-    "Fix lỗi đang bật Auto Farm bị chặn bàn phím / không bấm được Chat và ô nhập số trên mobile: bỏ VirtualUser click góc (0,0) khi FastAttack đang chạy & tạm dừng mọi phím/click giả khi đang mở Hub hoặc đang mở bàn phím (GetFocusedTextBox)",
-    "Chỉnh bước nhảy nút -/+ của Điểm mỗi lần (Auto Cộng Chỉ Số) thành ±5 điểm thay vì ±10"
+    "Auto Raid: báo rõ thông báo (toast + log) kèm thời gian còn lại khi mua Chip bằng 100k Beli dính hồi chiêu 2h, đồng thời tự lấy trái rác (<500k) trong Kho đổi Chip bỏ qua hồi chiêu",
+    "Fix lỗi Tự cất Trái vào Kho tự động cất ngược trái mà người chơi vừa lấy ra (Unstore) từ Kho",
+    "Fix hiển thị tên nhiệm vụ tiếng Việt rõ ràng (SEA_QUESTS/BOSS_DB) & tối ưu xoay môn võ Auto Superhuman không bị kẹt 1 môn"
   ],
-  "hash": "616585af8516"
+  "hash": "53ddbdfdebe6"
 }
