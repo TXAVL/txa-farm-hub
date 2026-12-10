@@ -1,8 +1,8 @@
 {
-  "version": "4.3.2",
+  "version": "4.3.3",
   "changelog": [
-    "Fix lỗi Auto Saber bước 5 đứng im khi cầm Thánh Tích (Relic): dò đúng ổ khóa Jungle.Final + tự firetouchinterest bằng cả nhân vật lẫn Relic.Handle + kích hoạt Relic để mở cửa bí mật ngay lập tức",
-    "Tự hóa Phật Tổ & né chiêu Boss Saber Expert (Shanks) ở bước 6"
+    "Thêm Cảnh báo PvP tự động: khi bị người chơi khác đánh chết lập tức hiện Toast đỏ + ghi Logs rõ tên người đánh (khuyên đổi server ít người)",
+    "Fix đứng đơ ở bờ tường nhiệm vụ ẩn Saber bước 5: kiểm tra nếu cửa bí mật đã mở thì vào thẳng bước 6 đánh Boss, đồng thời ép chạm ổ khóa bằng CFrame + MoveTo + firetouchinterest để mở cửa chắc chắn"
   ],
-  "hash": "fa89fb842d60"
+  "hash": "3b03606a64b3"
 }
