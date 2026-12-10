@@ -2,7 +2,8 @@
   "version": "4.6.2",
   "changelog": [
     "Fix lỗi Gom Quái (BringMob) không gom trên địa hình dốc/cầu thang (Lâu Đài Băng, Sea 2/3): nâng tia Raycast lên Y+6 chỉ chặn tường cao đặc >=16 stud, nâng SimulationRadius lên math.huge và khóa cứng tốc độ cụm quái",
-    "Fix Auto Cộng Chỉ Số chế độ Phân Bổ: chia đều điểm theo tỷ lệ hoàn thành (cur/target) cho tất cả chỉ số chưa đạt mục tiêu (ví dụ 3 điểm tự chia +2/+1 cho Cận Chiến & Phòng Thủ thay vì dồn hết vào 1 chỉ số)"
+    "Fix Auto Cộng Chỉ Số chế độ Phân Bổ: chia đều điểm theo tỷ lệ hoàn thành (cur/target) cho tất cả chỉ số chưa đạt mục tiêu (ví dụ 3 điểm tự chia +2/+1 cho Cận Chiến & Phòng Thủ thay vì dồn hết vào 1 chỉ số)",
+    "Thêm nút dấu (?) giải thích nhanh (tooltip nổi, tự đóng khi bấm chỗ khác hoặc sau 10s) cho Phân bổ chỉ số, Điểm mỗi lần, Raid, Nguyên liệu, Nhà máy, Cất trái, Chống Admin; nút Lưu cài đặt lưu toàn bộ cấu hình mới + trạng thái Auto Cộng điểm / Nhặt trái / ESP"
   ],
-  "hash": "8bdfefd77971"
+  "hash": "6460bb27fd90"
 }
