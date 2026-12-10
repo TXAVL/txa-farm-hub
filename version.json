@@ -1,7 +1,10 @@
 {
-  "version": "4.2.1",
+  "version": "4.3.0",
   "changelog": [
-    "Fix lỗi khởi tạo giao diện v4.2.0 (RAID_CHIP_LABELS bị khai báo trong block do..end khiến Hub dừng giữa Tab 2 và giữ lại bảng nhập key)"
+    "Fix bay mãi giữa biển khi làm nhiệm vụ Tàu Ma (ShipQuest1/Cursed Ship) & Đảo Người Cá: chặn tuyệt đối bay vượt biển 30k stud, tự hướng về cổng vào/ra và kích hoạt requestEntrance",
+    "Fix kẹt lòng đất ở Đảo Sa Mạc khi chạy Auto Nhiệm Vụ Ẩn Saber (dò đúng vị trí Torch/Burn/Cup + tự firetouchinterest & giữ độ cao an toàn) và đưa nút Auto Nhiệm Vụ Ẩn Saber lên ngay Tab Farm",
+    "Thêm Dịch chuyển TỨC THÌ tới Bạn Bè / Người chơi trong server (ưu tiên hiện [Bạn bè] lên đầu danh sách, bấm là tele thẳng ra chỗ bạn bè)",
+    "Ô nhập Key (cả gõ tay lẫn bấm Dán) tự động chuyển toàn bộ sang chữ IN HOA"
   ],
-  "hash": "a6c460b9ec3e"
+  "hash": "aa823709f3ed"
 }

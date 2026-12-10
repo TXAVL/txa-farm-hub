@@ -13,3 +13,4 @@ PRODUCT.md
 __pycache__/
 *.mp4
 studio_test_harness.lua
+.claude/
