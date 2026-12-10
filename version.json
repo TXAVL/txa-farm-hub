@@ -4,5 +4,5 @@
     "Tối ưu kiến trúc nội bộ: gom 45 biến cục bộ Luau vào bảng UI & W (hạ số biến top-level từ 155 xuống 110 / trần 200) giúp script nhẹ, ổn định và dễ mở rộng thêm tính năng",
     "Gộp router Serverless Functions trên Vercel Hobby từ 11/12 xuống còn 8/12 (giải phóng 4 slot trống, xóa file payload.js thừa, giữ nguyên 100% đường dẫn API cũ)"
   ],
-  "hash": "452d4dbab1bb"
+  "hash": "cdbd21316714"
 }
