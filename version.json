@@ -1,10 +1,9 @@
 {
-  "version": "4.6.0",
+  "version": "4.6.1",
   "changelog": [
-    "Thêm Auto Farm Nguyên Liệu (Sea 1/2/3 — 23 nguyên liệu: Cánh Thiên Thần, Lông Người Tuyết, Quặng Dung Nham, Đuôi Cá, Mảnh Bóng Tối, Sừng Ma Cà Rồng, Chất Phóng Xạ, Vảy Rồng, Bột Ca Cao, Ma Hỏa...)",
-    "Thêm Auto Nhà Máy (Auto Factory — Sea 2): tự bay vào đánh Core mỗi 1h30p nhận Trái Ác Quỷ miễn phí",
-    "Thêm Tự Thức Tỉnh Trái sau khi xong Đảo 5 Raid (Auto Awaken Fruit)",
-    "Thêm Chống Admin/Staff Blox Fruits (AntiAdmin): tự phát hiện Admin vào server và thoát an toàn"
+    "Nâng cấp toàn bộ ô nhập số (UI.stepper): cho phép bấm vào gõ số trực tiếp (ví dụ 2550), giữ nút -/+ để tăng giảm nhanh tự tăng tốc, và hiển thị rõ đơn vị giây (s)",
+    "Fix bay trên biển sang đảo khác bị xoay ngược / giật lùi mặt: tắt AutoRotate khi đang bay & khóa hướng nhìn thẳng theo hướng bay",
+    "Đồng bộ Tab Thông Tin tức thì theo sự kiện game (Level/Beli/Fragments/Trái) và tăng tốc Live Heartbeat lên 20 giây/lần khi có thay đổi để /admin cập nhật realtime nhanh hơn gấp 3 lần"
   ],
-  "hash": "433e0f938b8d"
+  "hash": "66ccda2865fe"
 }
