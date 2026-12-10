@@ -5,5 +5,5 @@
     "Fix lỗi đang bật Auto Farm bị chặn bàn phím / không bấm được Chat và ô nhập số trên mobile: bỏ VirtualUser click góc (0,0) khi FastAttack đang chạy & tạm dừng mọi phím/click giả khi đang mở Hub hoặc đang mở bàn phím (GetFocusedTextBox)",
     "Chỉnh bước nhảy nút -/+ của Điểm mỗi lần (Auto Cộng Chỉ Số) thành ±5 điểm thay vì ±10"
   ],
-  "hash": "d062c84dc295"
+  "hash": "c3282cb501a7"
 }
