@@ -1,9 +1,8 @@
 {
-  "version": "4.6.1",
+  "version": "4.6.2",
   "changelog": [
-    "Nâng cấp toàn bộ ô nhập số (UI.stepper): cho phép bấm vào gõ số trực tiếp (ví dụ 2550), giữ nút -/+ để tăng giảm nhanh tự tăng tốc, và hiển thị rõ đơn vị giây (s)",
-    "Fix bay trên biển sang đảo khác bị xoay ngược / giật lùi mặt: tắt AutoRotate khi đang bay & khóa hướng nhìn thẳng theo hướng bay",
-    "Đồng bộ Tab Thông Tin tức thì theo sự kiện game (Level/Beli/Fragments/Trái) và tăng tốc Live Heartbeat lên 20 giây/lần khi có thay đổi để /admin cập nhật realtime nhanh hơn gấp 3 lần"
+    "Fix lỗi Gom Quái (BringMob) không gom trên địa hình dốc/cầu thang (Lâu Đài Băng, Sea 2/3): nâng tia Raycast lên Y+6 chỉ chặn tường cao đặc >=16 stud, nâng SimulationRadius lên math.huge và khóa cứng tốc độ cụm quái",
+    "Fix Auto Cộng Chỉ Số chế độ Phân Bổ: chia đều điểm theo tỷ lệ hoàn thành (cur/target) cho tất cả chỉ số chưa đạt mục tiêu (ví dụ 3 điểm tự chia +2/+1 cho Cận Chiến & Phòng Thủ thay vì dồn hết vào 1 chỉ số)"
   ],
-  "hash": "66ccda2865fe"
+  "hash": "8bdfefd77971"
 }
