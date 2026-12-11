@@ -1,9 +1,8 @@
 {
-  "version": "4.6.6",
+  "version": "4.6.7",
   "changelog": [
-    "Fix lỗi chuyển Server thất bại (Unauthorized: Cannot teleport without a valid teleport token) trên Sea 2/3 bằng cách ưu tiên dùng __ServerBrowser nội bộ của Blox Fruits",
-    "Fix lỗi Shop bấm Mua Võ Người Cá (hoặc môn võ khác) bị cầm nhầm Electro khi server trả mã 2 — kiểm tra khớp đúng tên môn võ & tách rõ 2 dòng log hướng dẫn",
-    "Auto Farm: thêm tính năng Tự xử người tranh bãi (Level thấp hơn, bỏ qua Bạn bè / Đồng minh / cùng Hải Quân) kèm logs chi tiết + cập nhật tọa độ chuẩn NPC Sabi Sea 2 (712.6, 187.0, 656.5)"
+    "Nâng cấp toàn diện Auto Mở Sea 3: tự nhận nhiệm vụ Bartilo 1/3 (50 Swan Pirates, hóa Phật + gom quái), 2/3 (Boss Jeremy) và tự bay giải mã 8 ký tự Colosseum (3/3) -> đánh Don Swan & rip_indra -> mở cổng Sea 3",
+    "Nâng cấp Chống PvP chủ động: tự bay vọt lên +420 stud ngay khi người lạ Level >= bạn áp sát trong 55 stud (tránh bị combo one-shot) hoặc vừa tụt >= 3% máu, bỏ qua Bạn bè / Đồng minh / cùng Hải Quân"
   ],
-  "hash": "b1b63bd55771"
+  "hash": "c276b6f3cfe1"
 }
