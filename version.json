@@ -1,9 +1,9 @@
 {
-  "version": "4.6.5",
+  "version": "4.6.6",
   "changelog": [
-    "Auto Raid: báo rõ thông báo (toast + log) kèm thời gian còn lại khi mua Chip bằng 100k Beli dính hồi chiêu 2h, đồng thời tự lấy trái rác (<500k) trong Kho đổi Chip bỏ qua hồi chiêu",
-    "Fix lỗi Tự cất Trái vào Kho tự động cất ngược trái mà người chơi vừa lấy ra (Unstore) từ Kho",
-    "Fix hiển thị tên nhiệm vụ tiếng Việt rõ ràng (SEA_QUESTS/BOSS_DB) & tối ưu xoay môn võ Auto Superhuman không bị kẹt 1 môn"
+    "Fix lỗi chuyển Server thất bại (Unauthorized: Cannot teleport without a valid teleport token) trên Sea 2/3 bằng cách ưu tiên dùng __ServerBrowser nội bộ của Blox Fruits",
+    "Fix lỗi Shop bấm Mua Võ Người Cá (hoặc môn võ khác) bị cầm nhầm Electro khi server trả mã 2 — kiểm tra khớp đúng tên môn võ & tách rõ 2 dòng log hướng dẫn",
+    "Auto Farm: thêm tính năng Tự xử người tranh bãi (Level thấp hơn, bỏ qua Bạn bè / Đồng minh / cùng Hải Quân) kèm logs chi tiết + cập nhật tọa độ chuẩn NPC Sabi Sea 2 (712.6, 187.0, 656.5)"
   ],
-  "hash": "11b4f2f3a3df"
+  "hash": "b647238bedbf"
 }
