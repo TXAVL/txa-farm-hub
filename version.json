@@ -5,5 +5,5 @@
     "Fix lỗi Shop bấm Mua Võ Người Cá (hoặc môn võ khác) bị cầm nhầm Electro khi server trả mã 2 — kiểm tra khớp đúng tên môn võ & tách rõ 2 dòng log hướng dẫn",
     "Auto Farm: thêm tính năng Tự xử người tranh bãi (Level thấp hơn, bỏ qua Bạn bè / Đồng minh / cùng Hải Quân) kèm logs chi tiết + cập nhật tọa độ chuẩn NPC Sabi Sea 2 (712.6, 187.0, 656.5)"
   ],
-  "hash": "f34e8fa92d26"
+  "hash": "9b03587db2ed"
 }
