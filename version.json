@@ -1,6 +1,7 @@
 {
   "version": "4.9.2",
   "changelog": [
+    "Sửa nhân vật đứng im ở cổng khi bay tới khu vực đặc biệt (Đảo Dưới Nước)",
     "Đang farm hoặc đang bay thì chờ dừng mới cập nhật và hiện thông báo",
     "Đang farm mà bấm mục phải bay đi thì hỏi lại trước",
     "Danh sách đảo chỉ hiện đảo đã mở",
@@ -14,8 +15,9 @@
     "Mục nào thiếu điều kiện (cấp, Sea, VIP, chưa có mục tiêu) đều báo ngay",
     "Gia hạn key và VIP cập nhật trên hub không cần chạy lại"
   ],
-  "hash": "2514dc553ac1",
+  "hash": "427036eda54a",
   "changelog_en": [
+    "Fixed the character freezing at the gate when flying to special areas (Underwater City)",
     "Updates and notices wait until you stop farming or flying",
     "Asks before flying away while farming",
     "Island list only shows unlocked islands",
