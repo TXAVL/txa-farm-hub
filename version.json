@@ -1,6 +1,12 @@
 {
   "version": "4.9.2",
   "changelog": [
+    "Đang farm hoặc đang bay thì chờ dừng mới cập nhật và hiện thông báo",
+    "Đang farm mà bấm mục phải bay đi thì hỏi lại trước",
+    "Danh sách đảo chỉ hiện đảo đã mở",
+    "Hộp thông báo vừa mọi cỡ màn hình, nội dung dài thì cuộn",
+    "Báo rõ khi chưa làm nhiệm vụ mở Sea",
+    "Ẩn nút T khi hub đang mở",
     "VIP và Admin tự cập nhật khi có bản mới, bật tắt được trong tab Hệ Thống",
     "Key thường: hiện thông báo bản mới và cập nhật bằng tay",
     "Cộng hoặc trừ giờ key và VIP, hub báo khi hạn thay đổi",
@@ -8,8 +14,14 @@
     "Mục nào thiếu điều kiện (cấp, Sea, VIP, chưa có mục tiêu) đều báo ngay",
     "Gia hạn key và VIP cập nhật trên hub không cần chạy lại"
   ],
-  "hash": "ac417b7f0b21",
+  "hash": "e517dc787cd5",
   "changelog_en": [
+    "Updates and notices wait until you stop farming or flying",
+    "Asks before flying away while farming",
+    "Island list only shows unlocked islands",
+    "Dialogs fit any screen size and scroll",
+    "Tells you when the Sea unlock quest is missing",
+    "The T button now hides while the hub is open",
     "VIP and Admin update automatically, can be turned off in the System tab",
     "Free keys: new version notice, update manually",
     "Key and VIP time can be added or removed, the hub reports the change",
