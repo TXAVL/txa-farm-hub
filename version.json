@@ -15,7 +15,7 @@
     "Mục nào thiếu điều kiện (cấp, Sea, VIP, chưa có mục tiêu) đều báo ngay",
     "Gia hạn key và VIP cập nhật trên hub không cần chạy lại"
   ],
-  "hash": "427036eda54a",
+  "hash": "5bab6175c0d1",
   "changelog_en": [
     "Fixed the character freezing at the gate when flying to special areas (Underwater City)",
     "Updates and notices wait until you stop farming or flying",
@@ -30,5 +30,6 @@
     "New version notice with a What's new panel in your language",
     "Every menu item now tells you why it cannot run (level, Sea, VIP, no target)",
     "Key extensions and VIP update in the hub without re-running"
-  ]
+  ],
+  "built": 1797103469
 }
