@@ -1,18 +1,20 @@
 {
-  "version": "4.9.1",
+  "version": "4.9.2",
   "changelog": [
+    "VIP và Admin tự cập nhật khi có bản mới, bật tắt được trong tab Hệ Thống",
+    "Key thường: hiện thông báo bản mới và cập nhật bằng tay",
+    "Cộng hoặc trừ giờ key và VIP, hub báo khi hạn thay đổi",
     "Báo bản mới kèm bảng Có gì mới, theo ngôn ngữ đang chọn",
     "Mục nào thiếu điều kiện (cấp, Sea, VIP, chưa có mục tiêu) đều báo ngay",
-    "Gia hạn key và VIP cập nhật trên hub không cần chạy lại",
-    "Độ cao đứng đánh tới 50",
-    "Key thường: tự cộng điểm dồn một chỉ số, sửa lỗi hub dừng giữa chừng"
+    "Gia hạn key và VIP cập nhật trên hub không cần chạy lại"
   ],
-  "hash": "c62ae1b0e837",
+  "hash": "ac417b7f0b21",
   "changelog_en": [
+    "VIP and Admin update automatically, can be turned off in the System tab",
+    "Free keys: new version notice, update manually",
+    "Key and VIP time can be added or removed, the hub reports the change",
     "New version notice with a What's new panel in your language",
     "Every menu item now tells you why it cannot run (level, Sea, VIP, no target)",
-    "Key extensions and VIP update in the hub without re-running",
-    "Stand height can go up to 50",
-    "Free keys: auto stats into one stat, fixed the hub stopping while loading"
+    "Key extensions and VIP update in the hub without re-running"
   ]
 }
