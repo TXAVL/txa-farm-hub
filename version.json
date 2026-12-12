@@ -1,8 +1,10 @@
 {
-  "version": "4.6.7",
+  "version": "4.9.0",
   "changelog": [
-    "Nâng cấp toàn diện Auto Mở Sea 3: tự nhận nhiệm vụ Bartilo 1/3 (50 Swan Pirates, hóa Phật + gom quái), 2/3 (Boss Jeremy) và tự bay giải mã 8 ký tự Colosseum (3/3) -> đánh Don Swan & rip_indra -> mở cổng Sea 3",
-    "Nâng cấp Chống PvP chủ động: tự bay vọt lên +420 stud ngay khi người lạ Level >= bạn áp sát trong 55 stud (tránh bị combo one-shot) hoặc vừa tụt >= 3% máu, bỏ qua Bạn bè / Đồng minh / cùng Hải Quân"
+    "Mục nào thiếu điều kiện (cấp, Sea, VIP, chưa có mục tiêu) đều báo ngay",
+    "Gia hạn key và VIP cập nhật trên hub không cần chạy lại",
+    "Độ cao đứng đánh tới 50",
+    "Key thường: tự cộng điểm dồn một chỉ số, sửa lỗi hub dừng giữa chừng"
   ],
-  "hash": "c276b6f3cfe1"
+  "hash": "2e5f6779ff09"
 }
