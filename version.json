@@ -1,10 +1,18 @@
 {
-  "version": "4.9.0",
+  "version": "4.9.1",
   "changelog": [
+    "Báo bản mới kèm bảng Có gì mới, theo ngôn ngữ đang chọn",
     "Mục nào thiếu điều kiện (cấp, Sea, VIP, chưa có mục tiêu) đều báo ngay",
     "Gia hạn key và VIP cập nhật trên hub không cần chạy lại",
     "Độ cao đứng đánh tới 50",
     "Key thường: tự cộng điểm dồn một chỉ số, sửa lỗi hub dừng giữa chừng"
   ],
-  "hash": "2e5f6779ff09"
+  "hash": "c62ae1b0e837",
+  "changelog_en": [
+    "New version notice with a What's new panel in your language",
+    "Every menu item now tells you why it cannot run (level, Sea, VIP, no target)",
+    "Key extensions and VIP update in the hub without re-running",
+    "Stand height can go up to 50",
+    "Free keys: auto stats into one stat, fixed the hub stopping while loading"
+  ]
 }
