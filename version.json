@@ -1,6 +1,7 @@
 {
   "version": "4.9.2",
   "changelog": [
+    "Chưa đủ tiền thì không dẫn đi mua Karate Người Cá nữa, báo số Beli còn thiếu",
     "Sửa nhân vật đứng im ở cổng khi bay tới khu vực đặc biệt (Đảo Dưới Nước)",
     "Đang farm hoặc đang bay thì chờ dừng mới cập nhật và hiện thông báo",
     "Đang farm mà bấm mục phải bay đi thì hỏi lại trước",
@@ -15,8 +16,9 @@
     "Mục nào thiếu điều kiện (cấp, Sea, VIP, chưa có mục tiêu) đều báo ngay",
     "Gia hạn key và VIP cập nhật trên hub không cần chạy lại"
   ],
-  "hash": "5bab6175c0d1",
+  "hash": "04e30346ef41",
   "changelog_en": [
+    "No longer flies you to buy Fishman Karate without enough Beli, shows the amount instead",
     "Fixed the character freezing at the gate when flying to special areas (Underwater City)",
     "Updates and notices wait until you stop farming or flying",
     "Asks before flying away while farming",
@@ -31,5 +33,5 @@
     "Every menu item now tells you why it cannot run (level, Sea, VIP, no target)",
     "Key extensions and VIP update in the hub without re-running"
   ],
-  "built": 1797103469
+  "built": 1797103804
 }
