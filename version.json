@@ -14,7 +14,7 @@
     "Mục nào thiếu điều kiện (cấp, Sea, VIP, chưa có mục tiêu) đều báo ngay",
     "Gia hạn key và VIP cập nhật trên hub không cần chạy lại"
   ],
-  "hash": "e517dc787cd5",
+  "hash": "2514dc553ac1",
   "changelog_en": [
     "Updates and notices wait until you stop farming or flying",
     "Asks before flying away while farming",
