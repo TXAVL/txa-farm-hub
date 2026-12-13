@@ -1,6 +1,11 @@
 {
   "version": "5.0.1",
   "changelog": [
+    "Aimbot chạy sau camera của game nên không còn bị ghi đè",
+    "Sửa lỗi Sự kiện Biển, Dungeon và Giết ngay Raid bị dừng vì gọi hàm không tồn tại",
+    "Tách tab Đảo, Đổi Server, Di Chuyển giống video; thêm vào server theo Job ID",
+    "Thêm Vùng sát thương (mục Chiến đấu)",
+    "Dungeon: tự lấy Kiếm và Súng từ kho trước cổng",
     "Thêm nút Xóa sương mù (mục Hiệu Năng)",
     "Raid: hết Chip/hết trái thì nhân vật đứng yên, không bay lung tung nữa",
     "Cài đặt nhanh giao diện mới: Color Picker kéo dải màu cầu vồng trực tiếp & thanh kéo Độ trong suốt (Transparent 0–85%) xem thay đổi tức thì",
@@ -10,8 +15,13 @@
     "Câu Cá: dùng đúng chuỗi lệnh chuẩn & báo toast ngay + tự tắt nếu Balo chưa có Cần câu",
     "Đồng bộ 100% đa ngôn ngữ Tiếng Việt / English (1,395 chuỗi) & tối ưu ẩn/hiện theo trạng thái tài khoản và gói Key"
   ],
-  "hash": "96925cbbaca9",
+  "hash": "a95135db4bb1",
   "changelog_en": [
+    "Aimbot now runs after the game camera so it is no longer overwritten",
+    "Fixed Sea Events, Dungeon and Raid Kill Aura crashing on a missing function",
+    "Separate Islands, Server Hop and Travel tabs; new join-by-Job-ID box",
+    "New Damage Aura toggle (Combat section)",
+    "Dungeon: auto-equips a Sword and Gun from storage for the gate",
     "New Remove Fog toggle (Performance section)",
     "Raid: with no Chip or fruit left the character now stays put instead of flying off",
     "New Quick Settings UI: live rainbow Hue Color Picker bar & inline Transparency slider (0–85%) with instant preview",
@@ -21,5 +31,5 @@
     "Fishing: uses verified FishingRequest sequence & immediately toasts + auto-disables if no Fishing Rod is found",
     "100% Vietnamese / English i18n coverage (1,395 strings) & account-state / key-tier filtering"
   ],
-  "built": 1797183068
+  "built": 1797183579
 }
