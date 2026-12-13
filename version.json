@@ -1,6 +1,8 @@
 {
   "version": "4.9.3",
   "changelog": [
+    "Sửa không nhận được nhiệm vụ ở Đảo Sô Cô La (Lv 2300 đến 2399)",
+    "Gom quái không kéo quái ở xa khi không kiểm tra được quyền điều khiển, đỡ bị quái bóng",
     "Mở rộng giới hạn mục tiêu chỉ số và điểm mỗi lần cộng: key thường 2800, VIP và Admin 9000",
     "Không còn đứng im vì nhiệm vụ cũ: tự bỏ và nhận nhiệm vụ đúng cấp",
     "Auto Raid không còn bay sang đảo raid của người khác rồi đứng chờ",
@@ -25,8 +27,10 @@
     "Mục nào thiếu điều kiện (cấp, Sea, VIP, chưa có mục tiêu) đều báo ngay",
     "Gia hạn key và VIP cập nhật trên hub không cần chạy lại"
   ],
-  "hash": "0942c12c86b2",
+  "hash": "9ed14f54d347",
   "changelog_en": [
+    "Fixed quests not being accepted on Chocolate Land (Lv 2300 to 2399)",
+    "Gather no longer pulls far mobs it cannot verify control of, fewer ghost mobs",
     "Higher limits for stat targets and points per add: 2800 on free keys, 9000 on VIP and Admin",
     "No more standing still on an old quest: it is dropped and the right one for your level is taken",
     "Auto Raid no longer flies to another player's raid island and waits there",
@@ -51,5 +55,5 @@
     "Every menu item now tells you why it cannot run (level, Sea, VIP, no target)",
     "Key extensions and VIP update in the hub without re-running"
   ],
-  "built": 1797154783
+  "built": 1797165748
 }
