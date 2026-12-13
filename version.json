@@ -1,6 +1,7 @@
 {
   "version": "4.9.2",
   "changelog": [
+    "Đánh boss: chỉ né khi bị mất máu, không né liên tục nên hạ boss nhanh hơn",
     "Chưa đủ tiền thì không dẫn đi mua Karate Người Cá nữa, báo số Beli còn thiếu",
     "Sửa nhân vật đứng im ở cổng khi bay tới khu vực đặc biệt (Đảo Dưới Nước)",
     "Đang farm hoặc đang bay thì chờ dừng mới cập nhật và hiện thông báo",
@@ -16,8 +17,9 @@
     "Mục nào thiếu điều kiện (cấp, Sea, VIP, chưa có mục tiêu) đều báo ngay",
     "Gia hạn key và VIP cập nhật trên hub không cần chạy lại"
   ],
-  "hash": "04e30346ef41",
+  "hash": "4f1adb1786f9",
   "changelog_en": [
+    "Boss fights: dodge only when taking damage, so bosses die faster",
     "No longer flies you to buy Fishman Karate without enough Beli, shows the amount instead",
     "Fixed the character freezing at the gate when flying to special areas (Underwater City)",
     "Updates and notices wait until you stop farming or flying",
@@ -33,5 +35,5 @@
     "Every menu item now tells you why it cannot run (level, Sea, VIP, no target)",
     "Key extensions and VIP update in the hub without re-running"
   ],
-  "built": 1797103804
+  "built": 1797142578
 }
