@@ -1,21 +1,21 @@
 {
-  "version": "5.0.0",
+  "version": "5.0.1",
   "changelog": [
-    "Bản lớn v5.0.0: Ra mắt 5 tab mới — Dungeon (đủ 6 nhóm & 35 thẻ ưu tiên), Sự Kiện Biển & Đảo (Sea Beast / Đảo Tiền Sử / Kitsune), Câu Cá, Hiển Thị (ESP mở rộng Đảo/Hoa/Bánh Răng/NPC bán hàng), Trạng Thái Thế Giới (live) và Nhân Vật (Tốc độ/Nhảy/Lướt/Spectate/Aimbot)",
-    "Thêm Săn Trái Trong Shop (42 trái), mở rộng Cửa Hàng 1-Click (Phụ Kiện, Tộc Ghoul/Cyborg, Bizarre Rifle, Refined Flintlock) & Tự động bật Tộc V3/V4",
-    "Thêm Treo máy Đổi Server tìm Boss / Elite Hunter / Trăng Tròn (Full Moon) / Raid Nhà máy-Lâu đài (tự dừng khi có Chalice/Fist)",
-    "Thêm Màn hình đen treo máy tiết kiệm GPU (chạm để tắt) & Tự vào lại khi mất kết nối (Auto Rejoin)",
-    "Nâng cấp Gom Quái chuẩn quyền mạng (khóa mục tiêu dưới chân, chống quái bóng) & Auto Đánh Boss Law (Order — Sea 2)",
-    "Đồng bộ 100% đa ngôn ngữ Tiếng Việt / English (1,365+ chuỗi) & lưu toàn bộ cài đặt mới"
+    "Cài đặt nhanh giao diện mới: Color Picker kéo dải màu cầu vồng trực tiếp & thanh kéo Độ trong suốt (Transparent 0–85%) xem thay đổi tức thì",
+    "Mở rộng Tab Trạng Thái tự động theo đúng Sea đang đứng (Boss, Nhà Máy, Hoa Tộc V2, NPC Hiếm, Đảo Mirage/Tiền Sử/Kitsune, Mặt Trăng, Giờ game, Rương, PvP)",
+    "Nâng cấp Fix Lag Mạnh (map xám phẳng siêu nhẹ, xóa texture/decal/hiệu ứng như Axl Hub) + thêm tùy chọn Ẩn số sát thương (Hide Damage)",
+    "Thêm mô tả con cho toàn bộ các tính năng mới & thêm dấu (?) giải thích cho Auto Farm Đặc Biệt",
+    "Câu Cá: dùng đúng chuỗi lệnh chuẩn & báo toast ngay + tự tắt nếu Balo chưa có Cần câu",
+    "Đồng bộ 100% đa ngôn ngữ Tiếng Việt / English (1,395 chuỗi) & tối ưu ẩn/hiện theo trạng thái tài khoản và gói Key"
   ],
-  "hash": "15e888fee2d0",
+  "hash": "7d29d543c08e",
   "changelog_en": [
-    "Major Release v5.0.0: 5 new tabs — Dungeon (6 sections & 35 priority cards), Sea Events & Islands (Sea Beast / Prehistoric / Kitsune), Fishing, Visuals (ESP with Island/Flower/Gear/Dealers), Live World Status, and Player (Speed/Jump/Dash/Spectate/Aimbot)",
-    "Added 42-Fruit Shop Sniper, expanded 1-Click Shop (Accessories, Ghoul/Cyborg Race, Bizarre Rifle, Refined Flintlock) & Auto Race V3/V4",
-    "Added AFK Event Server Hopper for Boss / Elite Hunter / Full Moon / Factory & Castle Raid (auto-stops on Chalice/Fist)",
-    "Added GPU-Saving Black Screen AFK mode (tap to exit) & Auto Rejoin on Disconnect",
-    "Upgraded BringMob with strict network ownership (under-feet target lock, zero ghost mobs) & Auto Law Raid (Order — Sea 2)",
-    "100% Vietnamese / English i18n coverage (1,365+ strings) & full config persistence"
+    "New Quick Settings UI: live rainbow Hue Color Picker bar & inline Transparency slider (0–85%) with instant preview",
+    "Expanded dynamic Status Tab adapting to your current Sea (Bosses, Factory, Race V2 Flowers, Rare NPCs, Mirage/Prehistoric/Kitsune, Moon, Clock, Chests, PvP)",
+    "Upgraded Strong Fix Lag (flat gray low-poly map, strips textures/decals/effects) + added Hide Damage Numbers toggle",
+    "Added clear subtitles across all new v5 features & (?) help tooltips for Auto Special Farm",
+    "Fishing: uses verified FishingRequest sequence & immediately toasts + auto-disables if no Fishing Rod is found",
+    "100% Vietnamese / English i18n coverage (1,395 strings) & account-state / key-tier filtering"
   ],
-  "built": 1797181649
+  "built": 1797181946
 }
