@@ -22,7 +22,7 @@
     "Mục nào thiếu điều kiện (cấp, Sea, VIP, chưa có mục tiêu) đều báo ngay",
     "Gia hạn key và VIP cập nhật trên hub không cần chạy lại"
   ],
-  "hash": "b0481ee11e9e",
+  "hash": "7f8367cc0882",
   "changelog_en": [
     "Added a Buy Observation Haki button with level and Beli checks",
     "Fixed the hub leaving the farm to wait at a fruit it cannot pick up",
@@ -45,5 +45,5 @@
     "Every menu item now tells you why it cannot run (level, Sea, VIP, no target)",
     "Key extensions and VIP update in the hub without re-running"
   ],
-  "built": 1797143868
+  "built": 1797144241
 }
