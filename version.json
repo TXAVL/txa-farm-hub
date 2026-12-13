@@ -1,7 +1,8 @@
 {
   "version": "4.9.3",
   "changelog": [
-    "Cập nhật trần cấp & cộng chỉ số tối đa chuẩn game lên 2810 (tự dừng đúng 2810 và chuyển điểm sang chỉ số tiếp theo)",
+    "Tự nhặt Trái rơi: chuyển sang dịch chuyển tức thì (nhảy cổng gần nhất + CFrame + firetouchinterest + lao 420 stud/s) để nhặt trước người khác",
+    "Phân bổ động giới hạn cộng chỉ số theo gói key: Key Free tối đa 2000 mục tiêu / 500 mỗi lần; VIP và Admin mở khóa tối đa 2810",
     "Hoàn thiện Auto Raid: khóa tiến từng đảo (+1) & xóa neo đảo khi chết để không nhảy nhầm sang đảo 5 của người khác",
     "Tối ưu Gom Quái trên mobile: giữ gom mượt tới 165 stud khi executor không có isnetworkowner, không còn mất gom quái",
     "Hoàn thiện Tự xử người tranh bãi: tự bỏ qua 90s nếu đối phương đang tắt PvP/không tụt máu sau 4.5s + bỏ giật 20Hz khi chờ đổi nhiệm vụ",
@@ -31,9 +32,10 @@
     "Mục nào thiếu điều kiện (cấp, Sea, VIP, chưa có mục tiêu) đều báo ngay",
     "Gia hạn key và VIP cập nhật trên hub không cần chạy lại"
   ],
-  "hash": "7ca834d71981",
+  "hash": "6c910def177e",
   "changelog_en": [
-    "Updated max level & per-stat cap to 2810 to match the game (stops at 2810 and moves leftover points to remaining stats)",
+    "Auto Fruit Pickup: instant teleport (nearest portal + CFrame snap + firetouchinterest + 420 stud/s dash) so you grab fruits before anyone else",
+    "Dynamic stat limits by key tier: Free keys up to 2000 target / 500 batch; VIP and Admin unlock full 2810 max",
     "Hardened Auto Raid: step +1 island at a time & reset raid anchor on respawn so it never jumps to another player's Island 5",
     "Improved BringMob on mobile executors without isnetworkowner: safely pulls within 165 studs instead of disabling >85 studs",
     "Hardened Farm Stealer defense: skips PvP-disabled targets after 4.5s with no damage & removed 20Hz jitter during quest-switch grace window",
@@ -63,5 +65,5 @@
     "Every menu item now tells you why it cannot run (level, Sea, VIP, no target)",
     "Key extensions and VIP update in the hub without re-running"
   ],
-  "built": 1797170740
+  "built": 1797171103
 }
