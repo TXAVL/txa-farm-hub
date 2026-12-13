@@ -1,6 +1,9 @@
 {
-  "version": "4.9.2",
+  "version": "4.9.3",
   "changelog": [
+    "Sửa hub bỏ farm để đứng chờ ở trái nhặt không được",
+    "Haki Quan Sát: báo cần Lv 300 và cách mua",
+    "Chat hiện level người chơi, tự đổi khi họ lên cấp",
     "Né boss thấp hơn để không chui qua trần khi đánh trong nhà",
     "Đánh boss: chỉ né khi bị mất máu, không né liên tục nên hạ boss nhanh hơn",
     "Chưa đủ tiền thì không dẫn đi mua Karate Người Cá nữa, báo số Beli còn thiếu",
@@ -18,8 +21,11 @@
     "Mục nào thiếu điều kiện (cấp, Sea, VIP, chưa có mục tiêu) đều báo ngay",
     "Gia hạn key và VIP cập nhật trên hub không cần chạy lại"
   ],
-  "hash": "214675160925",
+  "hash": "bcad674825a0",
   "changelog_en": [
+    "Fixed the hub leaving the farm to wait at a fruit it cannot pick up",
+    "Observation Haki: shows the Lv 300 requirement and how to buy it",
+    "Chat shows player levels and updates them as they level up",
     "Lower boss dodge so you no longer pass through ceilings indoors",
     "Boss fights: dodge only when taking damage, so bosses die faster",
     "No longer flies you to buy Fishman Karate without enough Beli, shows the amount instead",
@@ -37,5 +43,5 @@
     "Every menu item now tells you why it cannot run (level, Sea, VIP, no target)",
     "Key extensions and VIP update in the hub without re-running"
   ],
-  "built": 1797142763
+  "built": 1797143701
 }
