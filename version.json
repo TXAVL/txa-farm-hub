@@ -8,7 +8,7 @@
     "Nâng cấp Gom Quái chuẩn quyền mạng (khóa mục tiêu dưới chân, chống quái bóng) & Auto Đánh Boss Law (Order — Sea 2)",
     "Đồng bộ 100% đa ngôn ngữ Tiếng Việt / English (1,365+ chuỗi) & lưu toàn bộ cài đặt mới"
   ],
-  "hash": "dc92f2b6da50",
+  "hash": "fcbbf4cadf92",
   "changelog_en": [
     "Major Release v5.0.0: 5 new tabs — Dungeon (6 sections & 35 priority cards), Sea Events & Islands (Sea Beast / Prehistoric / Kitsune), Fishing, Visuals (ESP with Island/Flower/Gear/Dealers), Live World Status, and Player (Speed/Jump/Dash/Spectate/Aimbot)",
     "Added 42-Fruit Shop Sniper, expanded 1-Click Shop (Accessories, Ghoul/Cyborg Race, Bizarre Rifle, Refined Flintlock) & Auto Race V3/V4",
@@ -17,5 +17,5 @@
     "Upgraded BringMob with strict network ownership (under-feet target lock, zero ghost mobs) & Auto Law Raid (Order — Sea 2)",
     "100% Vietnamese / English i18n coverage (1,365+ strings) & full config persistence"
   ],
-  "built": 1797181020
+  "built": 1797181348
 }
