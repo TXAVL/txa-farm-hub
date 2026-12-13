@@ -1,21 +1,21 @@
 {
   "version": "4.9.3",
   "changelog": [
+    "Ra mắt Tab Dungeon mới: Tự động hoàn thành Dungeon, phá Đèn/Lỗ phun, chọn 35 thẻ ưu tiên, mở khóa độ khó, tự động Bùa (Trinkets) và dịch chuyển thẳng bản đồ Dungeon",
     "Thêm Auto Đánh Boss Law (Order — Sea 2): tự mua Microchip, khởi động phòng Lab và hạ Boss Law lấy Core Brain / Mũ Zebra / Kiếm Koko",
     "Tự nhặt Trái rơi siêu nhanh: dịch chuyển thẳng tới trái để không bị mất lượt & thêm nút bay tới NPC Gacha Trái theo từng Sea",
     "Tự cộng chỉ số hỗ trợ tối đa 2810 chuẩn game (mở khóa trọn vẹn cho gói VIP) & tự tiếp tục farm sau khi cập nhật Hub",
-    "Cải thiện Auto Raid, Auto Nhà Máy, Gom Quái mượt hơn và thêm Boss Đồ Tể (The Saw — Sea 1)",
-    "Tự ẩn các mục đã hoàn thành (Mở Sea, Nhiệm vụ ẩn Saber, Mua Haki Quan Sát) cho gọn giao diện",
-    "Sửa lỗi nhiệm vụ Đảo Sô Cô La (Lv 2300–2399), đứng im khi lệch nhiệm vụ và nâng cấp Né Boss trong nhà"
+    "Cải thiện Gom Quái (khóa mục tiêu dưới chân, chống quái bóng), Auto Raid, Auto Nhà Máy và thêm Boss Đồ Tể (The Saw — Sea 1)",
+    "Tự ẩn các mục đã hoàn thành (Mở Sea, Nhiệm vụ ẩn Saber, Mua Haki Quan Sát) & sửa lỗi nhiệm vụ Đảo Sô Cô La (Lv 2300–2399)"
   ],
-  "hash": "8285c6f43c41",
+  "hash": "820c7eb530d8",
   "changelog_en": [
+    "New Dungeon Tab: Auto Complete Dungeon, auto break Shrines & Vents, 35 priority Dungeon cards, unlock difficulties, auto Trinkets, and instant Dungeon Hub teleport",
     "Added Auto Law Raid (Order — Sea 2): auto-buys Microchip, starts the Lab raid, and defeats Order for Core Brain / Zebra Cap / Koko",
     "Instant Fruit Pickup: teleports directly to dropped fruits + added Fly to Blox Fruit Gacha NPC button for every Sea",
     "Auto Stats now supports up to 2810 max cap (full cap unlocked for VIP) & automatically resumes farming after Hub updates",
-    "Improved Auto Raid, Auto Factory, smoother mob gathering, and added Sea 1 world boss The Saw",
-    "Automatically hides completed unlock items (Sea unlocks, Saber quest, Buy Observation Haki) for a cleaner menu",
-    "Fixed Chocolate Land quests (Lv 2300–2399), mismatched quest stalls, and improved indoor boss dodging"
+    "Improved BringMob (under-feet target lock, no ghost mobs), Auto Raid, Auto Factory, and added Sea 1 world boss The Saw",
+    "Automatically hides completed unlock items & fixed Chocolate Land quests (Lv 2300–2399)"
   ],
-  "built": 1797176626
+  "built": 1797177782
 }
