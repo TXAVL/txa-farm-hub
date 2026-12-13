@@ -1,6 +1,7 @@
 {
   "version": "4.9.2",
   "changelog": [
+    "Né boss thấp hơn để không chui qua trần khi đánh trong nhà",
     "Đánh boss: chỉ né khi bị mất máu, không né liên tục nên hạ boss nhanh hơn",
     "Chưa đủ tiền thì không dẫn đi mua Karate Người Cá nữa, báo số Beli còn thiếu",
     "Sửa nhân vật đứng im ở cổng khi bay tới khu vực đặc biệt (Đảo Dưới Nước)",
@@ -17,8 +18,9 @@
     "Mục nào thiếu điều kiện (cấp, Sea, VIP, chưa có mục tiêu) đều báo ngay",
     "Gia hạn key và VIP cập nhật trên hub không cần chạy lại"
   ],
-  "hash": "4f1adb1786f9",
+  "hash": "214675160925",
   "changelog_en": [
+    "Lower boss dodge so you no longer pass through ceilings indoors",
     "Boss fights: dodge only when taking damage, so bosses die faster",
     "No longer flies you to buy Fishman Karate without enough Beli, shows the amount instead",
     "Fixed the character freezing at the gate when flying to special areas (Underwater City)",
@@ -35,5 +37,5 @@
     "Every menu item now tells you why it cannot run (level, Sea, VIP, no target)",
     "Key extensions and VIP update in the hub without re-running"
   ],
-  "built": 1797142578
+  "built": 1797142763
 }
