@@ -1,21 +1,21 @@
 {
   "version": "4.9.3",
   "changelog": [
-    "Tự nhặt Trái rơi siêu nhanh: tự dịch chuyển thẳng tới trái để không bị mất lượt",
-    "Tự cộng chỉ số hỗ trợ tối đa 2810 chuẩn game (mở khóa trọn vẹn cho gói VIP)",
-    "Cập nhật Hub xong tự động bật lại chế độ farm đang chạy, không bị dừng giữa chừng",
-    "Cải thiện Auto Raid, Gom Quái mượt hơn và sửa lỗi không nhận được nhiệm vụ Đảo Sô Cô La (Lv 2300–2399)",
-    "Sửa đứng im khi lệch nhiệm vụ, nâng cấp Né Boss trong nhà và báo rõ điều kiện các tính năng",
-    "Thêm nút Tự mua Haki Quan Sát, hiển thị cấp độ trên khung chat và tự cập nhật khi có bản mới (VIP)"
+    "Thêm Auto Đánh Boss Law (Order — Sea 2): tự mua Microchip, khởi động phòng Lab và hạ Boss Law lấy Core Brain / Mũ Zebra / Kiếm Koko",
+    "Tự nhặt Trái rơi siêu nhanh: dịch chuyển thẳng tới trái để không bị mất lượt & thêm nút bay tới NPC Gacha Trái theo từng Sea",
+    "Tự cộng chỉ số hỗ trợ tối đa 2810 chuẩn game (mở khóa trọn vẹn cho gói VIP) & tự tiếp tục farm sau khi cập nhật Hub",
+    "Cải thiện Auto Raid, Auto Nhà Máy, Gom Quái mượt hơn và thêm Boss Đồ Tể (The Saw — Sea 1)",
+    "Tự ẩn các mục đã hoàn thành (Mở Sea, Nhiệm vụ ẩn Saber, Mua Haki Quan Sát) cho gọn giao diện",
+    "Sửa lỗi nhiệm vụ Đảo Sô Cô La (Lv 2300–2399), đứng im khi lệch nhiệm vụ và nâng cấp Né Boss trong nhà"
   ],
-  "hash": "7ca7344b6f14",
+  "hash": "22a6a92c1dd9",
   "changelog_en": [
-    "Instant Fruit Pickup: teleports directly to dropped fruits so you grab them first",
-    "Auto Stats now supports up to 2810 max cap (full cap unlocked for VIP)",
-    "Active farm mode now automatically resumes after updating the Hub",
-    "Improved Auto Raid, smoother mob gathering, and fixed Chocolate Land quests (Lv 2300–2399)",
-    "Fixed getting stuck on mismatched quests, improved indoor boss dodging, and clearer requirement notices",
-    "Added Buy Observation Haki button, live player levels in chat, and auto-updates for VIP"
+    "Added Auto Law Raid (Order — Sea 2): auto-buys Microchip, starts the Lab raid, and defeats Order for Core Brain / Zebra Cap / Koko",
+    "Instant Fruit Pickup: teleports directly to dropped fruits + added Fly to Blox Fruit Gacha NPC button for every Sea",
+    "Auto Stats now supports up to 2810 max cap (full cap unlocked for VIP) & automatically resumes farming after Hub updates",
+    "Improved Auto Raid, Auto Factory, smoother mob gathering, and added Sea 1 world boss The Saw",
+    "Automatically hides completed unlock items (Sea unlocks, Saber quest, Buy Observation Haki) for a cleaner menu",
+    "Fixed Chocolate Land quests (Lv 2300–2399), mismatched quest stalls, and improved indoor boss dodging"
   ],
-  "built": 1797174850
+  "built": 1797175005
 }
