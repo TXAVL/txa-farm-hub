@@ -8,7 +8,7 @@
     "Cải thiện Gom Quái (khóa mục tiêu dưới chân, chống quái bóng), Auto Raid, Auto Nhà Máy và thêm Boss Đồ Tể (The Saw — Sea 1)",
     "Tự ẩn các mục đã hoàn thành (Mở Sea, Nhiệm vụ ẩn Saber, Mua Haki Quan Sát) & sửa lỗi nhiệm vụ Đảo Sô Cô La (Lv 2300–2399)"
   ],
-  "hash": "820c7eb530d8",
+  "hash": "5e0500c80ba7",
   "changelog_en": [
     "New Dungeon Tab: Auto Complete Dungeon, auto break Shrines & Vents, 35 priority Dungeon cards, unlock difficulties, auto Trinkets, and instant Dungeon Hub teleport",
     "Added Auto Law Raid (Order — Sea 2): auto-buys Microchip, starts the Lab raid, and defeats Order for Core Brain / Zebra Cap / Koko",
@@ -17,5 +17,5 @@
     "Improved BringMob (under-feet target lock, no ghost mobs), Auto Raid, Auto Factory, and added Sea 1 world boss The Saw",
     "Automatically hides completed unlock items & fixed Chocolate Land quests (Lv 2300–2399)"
   ],
-  "built": 1797177782
+  "built": 1797179584
 }
