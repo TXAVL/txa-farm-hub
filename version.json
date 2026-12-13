@@ -1,6 +1,7 @@
 {
   "version": "4.9.3",
   "changelog": [
+    "Thêm nút Tự mua Haki Quan Sát, báo rõ khi thiếu cấp hoặc Beli",
     "Sửa hub bỏ farm để đứng chờ ở trái nhặt không được",
     "Haki Quan Sát: báo cần Lv 300 và cách mua",
     "Chat hiện level người chơi, tự đổi khi họ lên cấp",
@@ -21,8 +22,9 @@
     "Mục nào thiếu điều kiện (cấp, Sea, VIP, chưa có mục tiêu) đều báo ngay",
     "Gia hạn key và VIP cập nhật trên hub không cần chạy lại"
   ],
-  "hash": "bcad674825a0",
+  "hash": "b0481ee11e9e",
   "changelog_en": [
+    "Added a Buy Observation Haki button with level and Beli checks",
     "Fixed the hub leaving the farm to wait at a fruit it cannot pick up",
     "Observation Haki: shows the Lv 300 requirement and how to buy it",
     "Chat shows player levels and updates them as they level up",
@@ -43,5 +45,5 @@
     "Every menu item now tells you why it cannot run (level, Sea, VIP, no target)",
     "Key extensions and VIP update in the hub without re-running"
   ],
-  "built": 1797143701
+  "built": 1797143868
 }
