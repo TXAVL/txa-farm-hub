@@ -1,6 +1,7 @@
 {
   "version": "4.9.3",
   "changelog": [
+    "Auto Raid không còn bay sang đảo raid của người khác rồi đứng chờ",
     "Thêm nút Tự mua Haki Quan Sát, báo rõ khi thiếu cấp hoặc Beli",
     "Sửa hub bỏ farm để đứng chờ ở trái nhặt không được",
     "Haki Quan Sát: báo cần Lv 300 và cách mua",
@@ -22,8 +23,9 @@
     "Mục nào thiếu điều kiện (cấp, Sea, VIP, chưa có mục tiêu) đều báo ngay",
     "Gia hạn key và VIP cập nhật trên hub không cần chạy lại"
   ],
-  "hash": "7f8367cc0882",
+  "hash": "bc8fcf46c991",
   "changelog_en": [
+    "Auto Raid no longer flies to another player's raid island and waits there",
     "Added a Buy Observation Haki button with level and Beli checks",
     "Fixed the hub leaving the farm to wait at a fruit it cannot pick up",
     "Observation Haki: shows the Lv 300 requirement and how to buy it",
@@ -45,5 +47,5 @@
     "Every menu item now tells you why it cannot run (level, Sea, VIP, no target)",
     "Key extensions and VIP update in the hub without re-running"
   ],
-  "built": 1797144241
+  "built": 1797144615
 }
