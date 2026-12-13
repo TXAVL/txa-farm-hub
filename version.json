@@ -1,6 +1,9 @@
 {
   "version": "4.9.3",
   "changelog": [
+    "Hoàn thiện Auto Raid: khóa tiến từng đảo (+1) & xóa neo đảo khi chết để không nhảy nhầm sang đảo 5 của người khác",
+    "Tối ưu Gom Quái trên mobile: giữ gom mượt tới 165 stud khi executor không có isnetworkowner, không còn mất gom quái",
+    "Hoàn thiện Tự xử người tranh bãi: tự bỏ qua 90s nếu đối phương đang tắt PvP/không tụt máu sau 4.5s + bỏ giật 20Hz khi chờ đổi nhiệm vụ",
     "Sửa không nhận được nhiệm vụ ở Đảo Sô Cô La (Lv 2300 đến 2399)",
     "Gom quái không kéo quái ở xa khi không kiểm tra được quyền điều khiển, đỡ bị quái bóng",
     "Mở rộng giới hạn mục tiêu chỉ số và điểm mỗi lần cộng: key thường 2800, VIP và Admin 9000",
@@ -27,8 +30,11 @@
     "Mục nào thiếu điều kiện (cấp, Sea, VIP, chưa có mục tiêu) đều báo ngay",
     "Gia hạn key và VIP cập nhật trên hub không cần chạy lại"
   ],
-  "hash": "9ed14f54d347",
+  "hash": "d576a1ba3ca1",
   "changelog_en": [
+    "Hardened Auto Raid: step +1 island at a time & reset raid anchor on respawn so it never jumps to another player's Island 5",
+    "Improved BringMob on mobile executors without isnetworkowner: safely pulls within 165 studs instead of disabling >85 studs",
+    "Hardened Farm Stealer defense: skips PvP-disabled targets after 4.5s with no damage & removed 20Hz jitter during quest-switch grace window",
     "Fixed quests not being accepted on Chocolate Land (Lv 2300 to 2399)",
     "Gather no longer pulls far mobs it cannot verify control of, fewer ghost mobs",
     "Higher limits for stat targets and points per add: 2800 on free keys, 9000 on VIP and Admin",
@@ -55,5 +61,5 @@
     "Every menu item now tells you why it cannot run (level, Sea, VIP, no target)",
     "Key extensions and VIP update in the hub without re-running"
   ],
-  "built": 1797165748
+  "built": 1797167584
 }
