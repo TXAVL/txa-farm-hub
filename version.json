@@ -8,7 +8,7 @@
     "Câu Cá: dùng đúng chuỗi lệnh chuẩn & báo toast ngay + tự tắt nếu Balo chưa có Cần câu",
     "Đồng bộ 100% đa ngôn ngữ Tiếng Việt / English (1,395 chuỗi) & tối ưu ẩn/hiện theo trạng thái tài khoản và gói Key"
   ],
-  "hash": "7d29d543c08e",
+  "hash": "5e69e316ff8b",
   "changelog_en": [
     "New Quick Settings UI: live rainbow Hue Color Picker bar & inline Transparency slider (0–85%) with instant preview",
     "Expanded dynamic Status Tab adapting to your current Sea (Bosses, Factory, Race V2 Flowers, Rare NPCs, Mirage/Prehistoric/Kitsune, Moon, Clock, Chests, PvP)",
@@ -17,5 +17,5 @@
     "Fishing: uses verified FishingRequest sequence & immediately toasts + auto-disables if no Fishing Rod is found",
     "100% Vietnamese / English i18n coverage (1,395 strings) & account-state / key-tier filtering"
   ],
-  "built": 1797181946
+  "built": 1797182075
 }
