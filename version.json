@@ -7,13 +7,14 @@
     "Dungeon: tự trang bị Kiếm và Súng trước khi vào",
     "Sửa lỗi Sự kiện Biển, Dungeon, Raid và Aimbot",
     "Chọn màu giao diện bằng ô màu, hết giật khi đổi màu",
+    "Cày thông thạo: báo đúng tiến độ cho tài khoản mới",
     "Raid: hết Chip thì nhân vật đứng yên chờ",
     "Tùy chỉnh màu và độ trong suốt giao diện",
     "Tab Trạng Thái hiện thông tin theo đúng Sea",
     "Giảm lag tốt hơn, bổ sung tiếng Anh",
     "Nhiều tính năng mới sắp ra mắt"
   ],
-  "hash": "f27032217706",
+  "hash": "77ea7142cbb8",
   "changelog_en": [
     "New layout: separate Islands, Server Hop and Travel tabs",
     "Added Damage Aura, Remove Fog and Hide Damage Numbers",
@@ -21,11 +22,12 @@
     "Dungeon: equips your Sword and Gun before entering",
     "Fixed Sea Events, Dungeon, Raid and Aimbot issues",
     "Pick the interface color from swatches, no more stutter",
+    "Mastery farm: shows the right progress on new accounts",
     "Raid: your character waits in place when out of Chips",
     "Customize the interface color and transparency",
     "Status tab shows information for your current Sea",
     "Better lag reduction and more English text",
     "More features coming soon"
   ],
-  "built": 1797185804
+  "built": 1797186209
 }
