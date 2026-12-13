@@ -1,6 +1,7 @@
 {
   "version": "4.9.3",
   "changelog": [
+    "Không còn đứng im vì nhiệm vụ cũ: tự bỏ và nhận nhiệm vụ đúng cấp",
     "Auto Raid không còn bay sang đảo raid của người khác rồi đứng chờ",
     "Thêm nút Tự mua Haki Quan Sát, báo rõ khi thiếu cấp hoặc Beli",
     "Sửa hub bỏ farm để đứng chờ ở trái nhặt không được",
@@ -23,8 +24,9 @@
     "Mục nào thiếu điều kiện (cấp, Sea, VIP, chưa có mục tiêu) đều báo ngay",
     "Gia hạn key và VIP cập nhật trên hub không cần chạy lại"
   ],
-  "hash": "bc8fcf46c991",
+  "hash": "8a9a0f15d7ea",
   "changelog_en": [
+    "No more standing still on an old quest: it is dropped and the right one for your level is taken",
     "Auto Raid no longer flies to another player's raid island and waits there",
     "Added a Buy Observation Haki button with level and Beli checks",
     "Fixed the hub leaving the farm to wait at a fruit it cannot pick up",
@@ -47,5 +49,5 @@
     "Every menu item now tells you why it cannot run (level, Sea, VIP, no target)",
     "Key extensions and VIP update in the hub without re-running"
   ],
-  "built": 1797144615
+  "built": 1797144870
 }
