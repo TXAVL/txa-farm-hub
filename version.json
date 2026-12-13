@@ -8,7 +8,7 @@
     "Sửa đứng im khi lệch nhiệm vụ, nâng cấp Né Boss trong nhà và báo rõ điều kiện các tính năng",
     "Thêm nút Tự mua Haki Quan Sát, hiển thị cấp độ trên khung chat và tự cập nhật khi có bản mới (VIP)"
   ],
-  "hash": "fd79c0542758",
+  "hash": "64763a3424ba",
   "changelog_en": [
     "Instant Fruit Pickup: teleports directly to dropped fruits so you grab them first",
     "Auto Stats now supports up to 2810 max cap (full cap unlocked for VIP)",
@@ -17,5 +17,5 @@
     "Fixed getting stuck on mismatched quests, improved indoor boss dodging, and clearer requirement notices",
     "Added Buy Observation Haki button, live player levels in chat, and auto-updates for VIP"
   ],
-  "built": 1797173151
+  "built": 1797173482
 }
