@@ -1,6 +1,7 @@
 {
   "version": "4.9.3",
   "changelog": [
+    "Mở rộng giới hạn mục tiêu chỉ số và điểm mỗi lần cộng: key thường 2800, VIP và Admin 9000",
     "Không còn đứng im vì nhiệm vụ cũ: tự bỏ và nhận nhiệm vụ đúng cấp",
     "Auto Raid không còn bay sang đảo raid của người khác rồi đứng chờ",
     "Thêm nút Tự mua Haki Quan Sát, báo rõ khi thiếu cấp hoặc Beli",
@@ -24,8 +25,9 @@
     "Mục nào thiếu điều kiện (cấp, Sea, VIP, chưa có mục tiêu) đều báo ngay",
     "Gia hạn key và VIP cập nhật trên hub không cần chạy lại"
   ],
-  "hash": "8a9a0f15d7ea",
+  "hash": "0942c12c86b2",
   "changelog_en": [
+    "Higher limits for stat targets and points per add: 2800 on free keys, 9000 on VIP and Admin",
     "No more standing still on an old quest: it is dropped and the right one for your level is taken",
     "Auto Raid no longer flies to another player's raid island and waits there",
     "Added a Buy Observation Haki button with level and Beli checks",
@@ -49,5 +51,5 @@
     "Every menu item now tells you why it cannot run (level, Sea, VIP, no target)",
     "Key extensions and VIP update in the hub without re-running"
   ],
-  "built": 1797144870
+  "built": 1797154783
 }
