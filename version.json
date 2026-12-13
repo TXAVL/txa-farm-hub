@@ -1,6 +1,7 @@
 {
   "version": "5.0.1",
   "changelog": [
+    "Thẻ key admin ghi rõ hạn: Key vĩnh viễn",
     "Aimbot chạy sau camera của game nên không còn bị ghi đè",
     "Sửa lỗi Sự kiện Biển, Dungeon và Giết ngay Raid bị dừng vì gọi hàm không tồn tại",
     "Tách tab Đảo, Đổi Server, Di Chuyển giống video; thêm vào server theo Job ID",
@@ -15,8 +16,9 @@
     "Câu Cá: dùng đúng chuỗi lệnh chuẩn & báo toast ngay + tự tắt nếu Balo chưa có Cần câu",
     "Đồng bộ 100% đa ngôn ngữ Tiếng Việt / English (1,395 chuỗi) & tối ưu ẩn/hiện theo trạng thái tài khoản và gói Key"
   ],
-  "hash": "a95135db4bb1",
+  "hash": "9b00be440ab4",
   "changelog_en": [
+    "Admin key pill now shows its term: Lifetime key",
     "Aimbot now runs after the game camera so it is no longer overwritten",
     "Fixed Sea Events, Dungeon and Raid Kill Aura crashing on a missing function",
     "Separate Islands, Server Hop and Travel tabs; new join-by-Job-ID box",
@@ -31,5 +33,5 @@
     "Fishing: uses verified FishingRequest sequence & immediately toasts + auto-disables if no Fishing Rod is found",
     "100% Vietnamese / English i18n coverage (1,395 strings) & account-state / key-tier filtering"
   ],
-  "built": 1797183579
+  "built": 1797183733
 }
