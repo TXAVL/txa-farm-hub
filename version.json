@@ -8,7 +8,7 @@
     "Tự ẩn các mục đã hoàn thành (Mở Sea, Nhiệm vụ ẩn Saber, Mua Haki Quan Sát) cho gọn giao diện",
     "Sửa lỗi nhiệm vụ Đảo Sô Cô La (Lv 2300–2399), đứng im khi lệch nhiệm vụ và nâng cấp Né Boss trong nhà"
   ],
-  "hash": "8c5f773f0086",
+  "hash": "8285c6f43c41",
   "changelog_en": [
     "Added Auto Law Raid (Order — Sea 2): auto-buys Microchip, starts the Lab raid, and defeats Order for Core Brain / Zebra Cap / Koko",
     "Instant Fruit Pickup: teleports directly to dropped fruits + added Fly to Blox Fruit Gacha NPC button for every Sea",
@@ -17,5 +17,5 @@
     "Automatically hides completed unlock items (Sea unlocks, Saber quest, Buy Observation Haki) for a cleaner menu",
     "Fixed Chocolate Land quests (Lv 2300–2399), mismatched quest stalls, and improved indoor boss dodging"
   ],
-  "built": 1797176137
+  "built": 1797176626
 }
