@@ -1,21 +1,21 @@
 {
-  "version": "5.1.0",
+  "version": "5.2.0",
   "changelog": [
-    "Tìm kiếm toàn Hub: gõ từ khóa để tìm xuyên suốt cả 17 tab kèm nhãn tab, bấm kết quả là nhảy thẳng tới đúng mục và tự tô sáng vị trí",
-    "Bảng chọn màu chủ đạo mới (Color Picker 2D): chọn trực tiếp trên ô vuông sáng/đậm + dải màu cầu vồng + nhập mã #HEX, kéo mượt không giật lag",
-    "Sửa triệt để Random Trái (Gacha): dùng cổng quay trái mới nhất của Blox Fruits và tự đóng cửa sổ quay tránh kẹt màn hình",
-    "Nâng cấp Đánh Nhanh (Fast Attack) và Gom Quái khóa cứng cụm quái tại tâm gom, ăn sát thương đều và nhanh hơn rõ rệt",
-    "Hoàn thiện Dungeon (tự mở khóa độ khó, phá Đèn/Lỗ phun, đi qua cổng phòng tiếp theo), Câu Cá (bán cá & chiêu cần câu), và sửa lỗi Săn Trái Trong Shop",
-    "Thêm 2 mục Raid mới: Tự động lấy trái dưới 1M đổi Chip miễn phí & Giết ngay (Đảo 4-5)"
+    "Mở khóa trọn bộ Thông Thạo & Farm Cộng Dồn: Cày Thông Thạo Trái/Súng (tùy chỉnh % máu dứt điểm), Cày 600 Mastery mọi Kiếm & mọi Môn Võ (Sea 3)",
+    "Thêm đầy đủ nhiệm vụ Mở Khóa & Boss Sự Kiện: Auto Bartilo (Sea 2), Auto Yama, Auto Tushita, Auto Dragon Hunter, Auto True Triple Katana (TTK), Mua Kiếm Huyền Thoại, Mua màu Haki Barista, Auto Darkbeard / Cursed Captain / Soul Reaper / Rip Indra",
+    "Tự động ra/vào Đảo Ngầm (Submerged Island) bằng Tàu Ngầm ở Sea 3 & thêm Vùng Sát Thương (Damage Aura) tự đánh quái quanh nhân vật",
+    "Hoàn thiện Sự Kiện Biển & Câu Cá: Chế tạo Nam châm Núi lửa, Xoay thuyền chỉnh tốc độ, Dùng Dragonstorm, Tự mua mồi câu & Tự dùng chiêu cần câu",
+    "Mở rộng Cửa Hàng Chế Tạo Phụ Kiện Sự Kiện Biển (Dragonheart, Dragonstorm, Shark Anchor, Leviathan...), thêm chọn phe Hải Tặc / Hải Quân, Vào Server theo Job ID & Màn hình trắng tiết kiệm GPU",
+    "Xóa sạch toàn bộ mục 'Sắp ra mắt' — toàn bộ tính năng đã hoạt động thật và đồng bộ đa ngôn ngữ VI/EN"
   ],
-  "hash": "493f7c57abb9",
+  "hash": "bf7f58b74cb6",
   "changelog_en": [
-    "Global Hub Search: search across all 17 tabs at once with tab badges; tap any result to jump straight to and highlight the exact option",
-    "New 2D Fluent Color Picker: pick any accent color with a Saturation/Value box, rainbow Hue bar, and #HEX input with zero-lag dragging",
-    "Fixed Random Fruit (Gacha): upgraded to the latest Blox Fruits Gacha endpoint and auto-closes the spinner window to prevent UI stalls",
-    "Upgraded Fast Attack & BringMob physics lock for smoother, faster, and more consistent hit registration",
-    "Improved Dungeon (difficulty unlock, Shrines/Vents, next-room teleporter), Fishing (auto-sell & rod skills), and fixed Fruit Shop Sniper",
-    "Added 2 Raid options: Auto use sub-1M fruits for free Raid Chips & Instant Kill on Islands 4-5"
+    "Unlocked full Mastery & Stack Farming: Auto Fruit/Gun Mastery (configurable finish HP %), Auto 600 Mastery All Swords & All Fighting Styles (Sea 3)",
+    "Added full Unlock Quests & Event Bosses: Auto Bartilo (Sea 2), Auto Yama, Auto Tushita, Auto Dragon Hunter, Auto TTK, Auto Buy Legendary Swords, Buy Haki Color, Auto Darkbeard / Cursed Captain / Soul Reaper / Rip Indra",
+    "Added automatic Submerged Island Submarine transit (Sea 3) & Damage Aura auto-attacking all nearby enemies",
+    "Completed Sea Events & Fishing: Auto Craft Volcanic Magnet, adjustable Boat Spin Speed, Dragonstorm mode, Auto Buy Bait & Auto Rod Skill",
+    "Added Sea Event Accessories Craft Shop (Dragonheart, Dragonstorm, Shark Anchor, Leviathan...), Join Pirates/Marines team buttons, Join Server by Job ID & GPU-saving White Screen",
+    "Replaced all 'Coming Soon' placeholders with real working logic and full VI/EN i18n coverage"
   ],
-  "built": 1797258001
+  "built": 1797258395
 }
