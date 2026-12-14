@@ -14,7 +14,7 @@
     "Giảm lag tốt hơn, bổ sung tiếng Anh",
     "Nhiều tính năng mới sắp ra mắt"
   ],
-  "hash": "51f72ade5693",
+  "hash": "7556b81237ea",
   "changelog_en": [
     "New layout: separate Islands, Server Hop and Travel tabs",
     "Added Damage Aura, Remove Fog and Hide Damage Numbers",
@@ -29,5 +29,5 @@
     "Better lag reduction and more English text",
     "More features coming soon"
   ],
-  "built": 1797227753
+  "built": 1797257675
 }
