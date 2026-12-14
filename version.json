@@ -1,33 +1,21 @@
 {
-  "version": "5.0.1",
+  "version": "5.1.0",
   "changelog": [
-    "Giao diện mới: tách riêng tab Đảo, Đổi Server, Di Chuyển",
-    "Thêm Vùng sát thương, Xóa sương mù, Ẩn số sát thương",
-    "Đổi server: vào thẳng server bằng Job ID",
-    "Dungeon: tự trang bị Kiếm và Súng trước khi vào",
-    "Sửa lỗi Sự kiện Biển, Dungeon, Raid và Aimbot",
-    "Chọn màu giao diện bằng ô màu, hết giật khi đổi màu",
-    "Cày thông thạo: báo đúng tiến độ cho tài khoản mới",
-    "Raid: hết Chip thì nhân vật đứng yên chờ",
-    "Tùy chỉnh màu và độ trong suốt giao diện",
-    "Tab Trạng Thái hiện thông tin theo đúng Sea",
-    "Giảm lag tốt hơn, bổ sung tiếng Anh",
-    "Nhiều tính năng mới sắp ra mắt"
+    "Tìm kiếm toàn Hub: gõ từ khóa để tìm xuyên suốt cả 17 tab kèm nhãn tab, bấm kết quả là nhảy thẳng tới đúng mục và tự tô sáng vị trí",
+    "Bảng chọn màu chủ đạo mới (Color Picker 2D): chọn trực tiếp trên ô vuông sáng/đậm + dải màu cầu vồng + nhập mã #HEX, kéo mượt không giật lag",
+    "Sửa triệt để Random Trái (Gacha): dùng cổng quay trái mới nhất của Blox Fruits và tự đóng cửa sổ quay tránh kẹt màn hình",
+    "Nâng cấp Đánh Nhanh (Fast Attack) và Gom Quái khóa cứng cụm quái tại tâm gom, ăn sát thương đều và nhanh hơn rõ rệt",
+    "Hoàn thiện Dungeon (tự mở khóa độ khó, phá Đèn/Lỗ phun, đi qua cổng phòng tiếp theo), Câu Cá (bán cá & chiêu cần câu), và sửa lỗi Săn Trái Trong Shop",
+    "Thêm 2 mục Raid mới: Tự động lấy trái dưới 1M đổi Chip miễn phí & Giết ngay (Đảo 4-5)"
   ],
-  "hash": "7556b81237ea",
+  "hash": "493f7c57abb9",
   "changelog_en": [
-    "New layout: separate Islands, Server Hop and Travel tabs",
-    "Added Damage Aura, Remove Fog and Hide Damage Numbers",
-    "Server Hop: join a server by Job ID",
-    "Dungeon: equips your Sword and Gun before entering",
-    "Fixed Sea Events, Dungeon, Raid and Aimbot issues",
-    "Pick the interface color from swatches, no more stutter",
-    "Mastery farm: shows the right progress on new accounts",
-    "Raid: your character waits in place when out of Chips",
-    "Customize the interface color and transparency",
-    "Status tab shows information for your current Sea",
-    "Better lag reduction and more English text",
-    "More features coming soon"
+    "Global Hub Search: search across all 17 tabs at once with tab badges; tap any result to jump straight to and highlight the exact option",
+    "New 2D Fluent Color Picker: pick any accent color with a Saturation/Value box, rainbow Hue bar, and #HEX input with zero-lag dragging",
+    "Fixed Random Fruit (Gacha): upgraded to the latest Blox Fruits Gacha endpoint and auto-closes the spinner window to prevent UI stalls",
+    "Upgraded Fast Attack & BringMob physics lock for smoother, faster, and more consistent hit registration",
+    "Improved Dungeon (difficulty unlock, Shrines/Vents, next-room teleporter), Fishing (auto-sell & rod skills), and fixed Fruit Shop Sniper",
+    "Added 2 Raid options: Auto use sub-1M fruits for free Raid Chips & Instant Kill on Islands 4-5"
   ],
-  "built": 1797257675
+  "built": 1797258001
 }
