@@ -8,7 +8,7 @@
     "Thêm nút Tải / Làm mới danh sách Giftcode (giữ nguyên trạng thái đã nhập), Boss, Quái và Stock Trái",
     "Gọn gàng tab Hệ Thống: ẩn cụm công cụ Debug/Spy với người dùng thường, thêm nút sao chép thông tin phiên & đặt lại mặc định"
   ],
-  "hash": "4a2e7133b014",
+  "hash": "f14cc8a34133",
   "changelog_en": [
     "Fixed Main tab overlapping Home tab & Discord icon on initial Hub load",
     "Upgraded full-Hub Color Picker (live background/border/sidebar/accent tinting + Reset default color button)",
@@ -17,5 +17,5 @@
     "Added Refresh List buttons for Giftcodes (preserving redeemed status), Bosses, Mobs, and Fruit Stock",
     "Cleaned up System tab: hid internal Debug/Spy tools from regular users and added Copy Session Info & Reset Defaults"
   ],
-  "built": 1797268619
+  "built": 1797268976
 }
