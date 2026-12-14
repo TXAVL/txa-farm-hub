@@ -8,7 +8,7 @@
     "Mở rộng Cửa Hàng Chế Tạo Phụ Kiện Sự Kiện Biển (Dragonheart, Dragonstorm, Shark Anchor, Leviathan...), thêm chọn phe Hải Tặc / Hải Quân, Vào Server theo Job ID & Màn hình trắng tiết kiệm GPU",
     "Xóa sạch toàn bộ mục 'Sắp ra mắt' — toàn bộ tính năng đã hoạt động thật và đồng bộ đa ngôn ngữ VI/EN"
   ],
-  "hash": "bf7f58b74cb6",
+  "hash": "2de81233f78b",
   "changelog_en": [
     "Unlocked full Mastery & Stack Farming: Auto Fruit/Gun Mastery (configurable finish HP %), Auto 600 Mastery All Swords & All Fighting Styles (Sea 3)",
     "Added full Unlock Quests & Event Bosses: Auto Bartilo (Sea 2), Auto Yama, Auto Tushita, Auto Dragon Hunter, Auto TTK, Auto Buy Legendary Swords, Buy Haki Color, Auto Darkbeard / Cursed Captain / Soul Reaper / Rip Indra",
@@ -17,5 +17,5 @@
     "Added Sea Event Accessories Craft Shop (Dragonheart, Dragonstorm, Shark Anchor, Leviathan...), Join Pirates/Marines team buttons, Join Server by Job ID & GPU-saving White Screen",
     "Replaced all 'Coming Soon' placeholders with real working logic and full VI/EN i18n coverage"
   ],
-  "built": 1797258395
+  "built": 1797258668
 }
