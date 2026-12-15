@@ -1,21 +1,21 @@
 {
   "version": "5.2.2",
   "changelog": [
-    "Hoàn thiện Dragonstorm (RE/ShootGunEvent) & thêm Combo Dragonstorm tự bắn tàu khi farm Sự kiện Biển",
-    "Nâng cấp Đảo Tiền Sử: tự xử lý VolcanoRocks, fireproximityprompt Core/Xương/Trứng, thêm tùy chọn tự Reset sau khi nhặt xong & ưu tiên RF/Craft chế Nam châm Núi lửa",
-    "Tối ưu đổi Azure Ember (chỉ gọi KitsuneStatuePray + Trade khi kho đủ số lượng)",
-    "Hoàn thiện Auto Tushita (TushitaProgress, đốt 5 đuốc Holy Torch & bay cửa bí mật khi có rip_indra) + bổ sung RF/DragonHunter",
-    "Thêm Silent Aim chiêu thức (Aim Skills qua __namecall) cho mục tiêu Người chơi / Quái đang bật Aimbot",
-    "Bổ sung ESP Đảo đặc biệt bằng AnchorPart (Mirage, Kitsune, Prehistoric) khi bật ESP Đảo"
+    "Hoàn thiện hỗ trợ súng Dragonstorm khi farm Sự kiện Biển & thêm chế độ tự chuyển Dragonstorm khi gặp tàu địch",
+    "Nâng cấp toàn diện Đảo Tiền Sử: tự xử lý vết nứt núi lửa, tự nhặt Xương Khủng Long & Trứng Rồng, thêm tùy chọn tự Reset sau khi nhặt xong và chế tạo Nam châm Núi lửa ổn định hơn",
+    "Tối ưu tự động đổi Azure Ember ở Đảo Kitsune: chỉ đổi khi trong túi đã đủ số lượng cài đặt",
+    "Hoàn thiện Auto Tushita đầy đủ các bước: tự bay vào cửa bí mật khi có rip_indra, tự đốt đủ 5 ngọn đuốc rồi săn Boss Longma",
+    "Thêm chế độ Silent Aim chiêu thức (tự nắn hướng chiêu về phía Người chơi hoặc Quái đang khóa Aimbot)",
+    "Nâng cấp ESP Đảo: hiển thị rõ vị trí Đảo Bí Ẩn (Mirage), Đảo Kitsune và Đảo Tiền Sử ngay khi xuất hiện"
   ],
   "hash": "e04dfc69281f",
   "changelog_en": [
-    "Wired Dragonstorm (RE/ShootGunEvent) & added Dragonstorm Ship Combo for Sea Events",
-    "Upgraded Prehistoric Island: VolcanoRocks handling, ProximityPrompt on Core/Bones/Eggs, Auto Reset after looting & RF/Craft priority for Volcanic Magnet",
-    "Optimized Kitsune Azure Ember trade (only invokes KitsuneStatuePray + Trade when inventory meets threshold)",
-    "Completed Auto Tushita quest flow (TushitaProgress, Holy Torch 1-5 & rip_indra secret door) + RF/DragonHunter check",
-    "Added Silent Aim Skills (__namecall Vector3/CFrame redirect) synced with Player/Mob Aimbot",
-    "Added invisible AnchorPart ESP for Special Islands (Mirage, Kitsune, Prehistoric) under Island ESP"
+    "Completed Dragonstorm gun support for Sea Events and added auto-switch combo for enemy ships",
+    "Upgraded Prehistoric Island automation: handles volcano fissures, loots Dino Bones & Dragon Eggs, adds Auto Reset after looting, and improves Volcanic Magnet crafting",
+    "Improved Kitsune Island Azure Ember trading to trigger only once your inventory reaches the target amount",
+    "Completed full Auto Tushita questline: heads to the secret door during rip_indra, lights all 5 torches, then fights Longma",
+    "Added Silent Aim for skills, automatically steering abilities toward your locked Player or Mob Aimbot target",
+    "Upgraded Island ESP to clearly mark Mirage Island, Kitsune Island, and Prehistoric Island as soon as they spawn"
   ],
   "built": 1797348093
 }
