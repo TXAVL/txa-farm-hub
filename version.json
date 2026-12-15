@@ -1,21 +1,21 @@
 {
-  "version": "5.2.2",
+  "version": "5.2.3",
   "changelog": [
-    "Hoàn thiện hỗ trợ súng Dragonstorm khi farm Sự kiện Biển & thêm chế độ tự chuyển Dragonstorm khi gặp tàu địch",
-    "Nâng cấp toàn diện Đảo Tiền Sử: tự xử lý vết nứt núi lửa, tự nhặt Xương Khủng Long & Trứng Rồng, thêm tùy chọn tự Reset sau khi nhặt xong và chế tạo Nam châm Núi lửa ổn định hơn",
-    "Tối ưu tự động đổi Azure Ember ở Đảo Kitsune: chỉ đổi khi trong túi đã đủ số lượng cài đặt",
-    "Hoàn thiện Auto Tushita đầy đủ các bước: tự bay vào cửa bí mật khi có rip_indra, tự đốt đủ 5 ngọn đuốc rồi săn Boss Longma",
-    "Thêm chế độ Silent Aim chiêu thức (tự nắn hướng chiêu về phía Người chơi hoặc Quái đang khóa Aimbot)",
-    "Nâng cấp ESP Đảo: hiển thị rõ vị trí Đảo Bí Ẩn (Mirage), Đảo Kitsune và Đảo Tiền Sử ngay khi xuất hiện"
+    "Thêm 2 chế độ Fix Lag: Fix Lag Cơ Bản (giảm đồ họa, tắt bóng & giữ màu map) và Siêu Fix Lag (xóa texture/hiệu ứng, tối ưu bản đồ nhẹ nhất cho máy yếu treo auto farm)",
+    "Nâng cấp Sự Kiện Biển: hỗ trợ súng Dragonstorm bắn tàu và chế độ An Toàn tự bay cao hồi máu khi máu thấp",
+    "Hoàn thiện Đảo Tiền Sử & Kitsune: tự vá vết nứt núi lửa, nhặt Xương/Trứng nhanh, tự Reset sau khi nhặt xong, tự chế tạo Nam châm Núi lửa & đổi Azure Ember",
+    "Bổ sung đầy đủ các bước nhiệm vụ Tushita (cửa bí mật khi có rip_indra & đốt đủ 5 đuốc) và Dragon Hunter",
+    "Thêm hỗ trợ nắn hướng chiêu thức (Silent Aim), Bay nhanh qua Cổng Dịch Chuyển khi bay xa (Sea 2/3) và ESP Đảo Bí Ẩn / Kitsune / Tiền Sử",
+    "Tối ưu ổn định giao diện các tab Di Chuyển, Câu Cá và Cài Đặt Farm"
   ],
-  "hash": "e04dfc69281f",
+  "hash": "a55b5882b8c5",
   "changelog_en": [
-    "Completed Dragonstorm gun support for Sea Events and added auto-switch combo for enemy ships",
-    "Upgraded Prehistoric Island automation: handles volcano fissures, loots Dino Bones & Dragon Eggs, adds Auto Reset after looting, and improves Volcanic Magnet crafting",
-    "Improved Kitsune Island Azure Ember trading to trigger only once your inventory reaches the target amount",
-    "Completed full Auto Tushita questline: heads to the secret door during rip_indra, lights all 5 torches, then fights Longma",
-    "Added Silent Aim for skills, automatically steering abilities toward your locked Player or Mob Aimbot target",
-    "Upgraded Island ESP to clearly mark Mirage Island, Kitsune Island, and Prehistoric Island as soon as they spawn"
+    "Added 2 Fix Lag modes: Basic Fix Lag (lower graphics, no shadows, keeps map colors) and Super Fix Lag (strips textures/effects for ultra-light AFK farming on low-end devices)",
+    "Upgraded Sea Events: Dragonstorm ship combo support and SafeMode auto-retreat to high altitude at low HP",
+    "Completed Prehistoric & Kitsune Islands: auto-seal VolcanoRocks, fast Bone/Egg pickup, optional auto-reset after looting, auto-craft Volcanic Magnet, and Azure Ember trading",
+    "Added full Tushita quest steps (secret door during rip_indra & lighting all 5 torches) and Dragon Hunter check",
+    "Added Silent Aim for skills, Portal Teleport shortcut for long flights (Sea 2/3), and special island ESP (Mirage / Kitsune / Prehistoric)",
+    "Improved stability across Teleport, Fishing, and Farm Settings tabs"
   ],
-  "built": 1797348093
+  "built": 1797275906
 }
