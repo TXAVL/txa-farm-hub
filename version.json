@@ -7,7 +7,7 @@
     "Mở rộng toàn diện Đổi Server tự động: tìm Gần Trăng Tròn, Đảo Bí Ẩn (Mirage), Đảo Kitsune, Đảo Tiền Sử, NPC Kiếm Huyền Thoại (Sea 2) và NPC Haki Barista (Sea 3)",
     "Bổ sung M1 Trái Ác Quỷ cho Sự Kiện Biển, bộ lọc bỏ qua chế tạo/Xương/Trứng Đảo Tiền Sử, nút bay thẳng Đảo đặc biệt, Xóa vị trí câu cá & Mở Sổ Cá (Fish Index)"
   ],
-  "hash": "e3629609023e",
+  "hash": "80cf96ff9c43",
   "changelog_en": [
     "Added Auto Leech Raid (Sea 2/3): auto-finds an empty Raid pod without buying a Chip or needing Lv 1100, optional Safe High-Hover (+125 studs), and Auto Awaken on finish",
     "Added dedicated V2 unlocks: Auto Instinct V2 (Sea 3 — Citizen Quest, Banana/Apple/Pineapple Fruit Bowl & Hungry Man), Sharkman Karate V2, Race V2 (3 Flowers), and Death Step V2",
@@ -15,5 +15,5 @@
     "Expanded Auto Server Hop: Near Full Moon, Mirage Island, Kitsune Island, Prehistoric Island, Legendary Sword Dealer (Sea 2), and Barista Haki Dealer (Sea 3)",
     "Added Sea Event M1 Fruit mode, Prehistoric ignore filters (Craft / Bone / Egg), instant special-island teleports, Clear Fishing Pos, and Open Fish Index"
   ],
-  "built": 1797478896
+  "built": 1797479090
 }
