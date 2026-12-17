@@ -1,21 +1,19 @@
 {
-  "version": "5.2.3",
+  "version": "5.2.4",
   "changelog": [
-    "Thêm 2 chế độ Fix Lag: Fix Lag Cơ Bản (giảm đồ họa, tắt bóng & giữ màu map) và Siêu Fix Lag (xóa texture/hiệu ứng, tối ưu bản đồ nhẹ nhất cho máy yếu treo auto farm)",
-    "Nâng cấp Sự Kiện Biển: hỗ trợ súng Dragonstorm bắn tàu và chế độ An Toàn tự bay cao hồi máu khi máu thấp",
-    "Hoàn thiện Đảo Tiền Sử & Kitsune: tự vá vết nứt núi lửa, nhặt Xương/Trứng nhanh, tự Reset sau khi nhặt xong, tự chế tạo Nam châm Núi lửa & đổi Azure Ember",
-    "Bổ sung đầy đủ các bước nhiệm vụ Tushita (cửa bí mật khi có rip_indra & đốt đủ 5 đuốc) và Dragon Hunter",
-    "Thêm hỗ trợ nắn hướng chiêu thức (Silent Aim), Bay nhanh qua Cổng Dịch Chuyển khi bay xa (Sea 2/3) và ESP Đảo Bí Ẩn / Kitsune / Tiền Sử",
-    "Tối ưu ổn định giao diện các tab Di Chuyển, Câu Cá và Cài Đặt Farm"
+    "Thêm Auto Đi Ké Raid cùng người khác (Sea 2/3): tự tìm buồng trống đứng chờ không cần mua Chip hay đủ Lv 1100, tùy chọn Trốn trên cao an toàn (+125 stud) tránh mất máu và tự Awaken sau khi xong",
+    "Thêm bộ cày mở khóa riêng tại Sea 2: Auto Lấy Karate Người Cá V2 (Sharkman Karate), Auto Nâng Tộc V2 (Alchemist 3 Hoa) và Auto Lấy Đấm Lửa V2 (Death Step)",
+    "Sửa triệt để lỗi không tự đổi món khi cày 600 Thông Thạo: đọc Mastery trực tiếp trên vũ khí đang cầm để xoay vòng ngay sang Kiếm / Súng / Môn Võ tiếp theo, thêm chọn bãi Xương / Bánh / Quái gần nhất",
+    "Mở rộng toàn diện Đổi Server tự động: tìm Gần Trăng Tròn, Đảo Bí Ẩn (Mirage), Đảo Kitsune, Đảo Tiền Sử, NPC Kiếm Huyền Thoại (Sea 2) và NPC Haki Barista (Sea 3)",
+    "Bổ sung M1 Trái Ác Quỷ cho Sự Kiện Biển, bộ lọc bỏ qua chế tạo/Xương/Trứng Đảo Tiền Sử, nút bay thẳng Đảo đặc biệt, Xóa vị trí câu cá & Mở Sổ Cá (Fish Index)"
   ],
-  "hash": "a55b5882b8c5",
+  "hash": "af3ee6db1270",
   "changelog_en": [
-    "Added 2 Fix Lag modes: Basic Fix Lag (lower graphics, no shadows, keeps map colors) and Super Fix Lag (strips textures/effects for ultra-light AFK farming on low-end devices)",
-    "Upgraded Sea Events: Dragonstorm ship combo support and SafeMode auto-retreat to high altitude at low HP",
-    "Completed Prehistoric & Kitsune Islands: auto-seal VolcanoRocks, fast Bone/Egg pickup, optional auto-reset after looting, auto-craft Volcanic Magnet, and Azure Ember trading",
-    "Added full Tushita quest steps (secret door during rip_indra & lighting all 5 torches) and Dragon Hunter check",
-    "Added Silent Aim for skills, Portal Teleport shortcut for long flights (Sea 2/3), and special island ESP (Mirage / Kitsune / Prehistoric)",
-    "Improved stability across Teleport, Fishing, and Farm Settings tabs"
+    "Added Auto Leech Raid (Sea 2/3): auto-finds an empty Raid pod without buying a Chip or needing Lv 1100, optional Safe High-Hover (+125 studs), and Auto Awaken on finish",
+    "Added dedicated Sea 2 V2 unlocks: Auto Sharkman Karate V2, Auto Race V2 (Alchemist 3 Flowers), and Auto Death Step V2",
+    "Fixed 600 Mastery auto-switching across Swords, Guns, and Fighting Styles with live mastery detection and selectable farm spots (Bones / Cake / Nearest)",
+    "Expanded Auto Server Hop: Near Full Moon, Mirage Island, Kitsune Island, Prehistoric Island, Legendary Sword Dealer (Sea 2), and Barista Haki Dealer (Sea 3)",
+    "Added Sea Event M1 Fruit mode, Prehistoric ignore filters (Craft / Bone / Egg), instant special-island teleports, Clear Fishing Pos, and Open Fish Index"
   ],
-  "built": 1797275906
+  "built": 1797476848
 }
